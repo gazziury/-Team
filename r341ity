@@ -8,17 +8,25 @@ http://stream.vagalume.fm/hls/14660048951600695455/aac.m3u8
 
 
 
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBNUb43UxJLiiD_q7AuEkiVded4PYUp7502AQlGtKmnQ&s=10" group-title="EL GRAN HERMANO (CHILE) 1",PRINCIPAL
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://media.chilevision.cl/2026/12/GH_Card-app-2-2-768x432.png" group-title="EL GRAN HERMANO (CHILE) 1",PRINCIPAL
 http://nousplayer.io:8880/007510a1/miguelnieto/1285296
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Logotipo_Secundario_de_Chilevisi%C3%B3n.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="EL GRAN HERMANO (CHILE) 1",Chilevision
+http://nousplayer.io:8880/007510a1/miguelnieto/1155836
 
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBNUb43UxJLiiD_q7AuEkiVded4PYUp7502AQlGtKmnQ&s=10" group-title="EL GRAN HERMANO (CHILE) 2",PRINCIPAL
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://media.chilevision.cl/2026/12/GH_Card-app-2-2-768x432.png" group-title="EL GRAN HERMANO (CHILE) 2",PRINCIPAL
 http://nousplayer.io:8880/robertogarci4/017261/1285296
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Logotipo_Secundario_de_Chilevisi%C3%B3n.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="EL GRAN HERMANO (CHILE) 2",Chilevision
+http://nousplayer.io:8880/robertogarci4/017261/1155836
 
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBNUb43UxJLiiD_q7AuEkiVded4PYUp7502AQlGtKmnQ&s=10" group-title="EL GRAN HERMANO (CHILE) 3",PRINCIPAL
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://media.chilevision.cl/2026/12/GH_Card-app-2-2-768x432.png" group-title="EL GRAN HERMANO (CHILE) 3",PRINCIPAL
 http://nousplayer.io:8880/Esteban222/Correa222/1285296
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Logotipo_Secundario_de_Chilevisi%C3%B3n.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="EL GRAN HERMANO (CHILE) 3",Chilevision
+http://nousplayer.io:8880/Esteban222/Correa222/1155836
 
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBNUb43UxJLiiD_q7AuEkiVded4PYUp7502AQlGtKmnQ&s=10" group-title="EL GRAN HERMANO (CHILE) 4",PRINCIPAL
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://media.chilevision.cl/2026/12/GH_Card-app-2-2-768x432.png" group-title="EL GRAN HERMANO (CHILE) 4",PRINCIPAL
 http://nousplayer.io:8880/osvaldoserga/os4112021/1285296
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Logotipo_Secundario_de_Chilevisi%C3%B3n.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="EL GRAN HERMANO (CHILE) 4",Chilevision
+http://nousplayer.io:8880/osvaldoserga/os4112021/1155836
 
 
 
