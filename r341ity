@@ -8,25 +8,17 @@ http://stream.vagalume.fm/hls/14660048951600695455/aac.m3u8
 
 
 
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBNUb43UxJLiiD_q7AuEkiVded4PYUp7502AQlGtKmnQ&s=10" group-title="EL GRAN HERMANO (URUGUAY) 1",PRINCIPAL
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBNUb43UxJLiiD_q7AuEkiVded4PYUp7502AQlGtKmnQ&s=10" group-title="EL GRAN HERMANO (CHILE) 1",PRINCIPAL
 http://nousplayer.io:8880/007510a1/miguelnieto/1285296
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c8/Canal_10_Uruguay_Logo_1960.webp?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="EL GRAN HERMANO (URUGUAY) 1",CANAL 10
-http://nousplayer.io:8880/007510a1/miguelnieto/1218122
 
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBNUb43UxJLiiD_q7AuEkiVded4PYUp7502AQlGtKmnQ&s=10" group-title="EL GRAN HERMANO (URUGUAY) 2",PRINCIPAL
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBNUb43UxJLiiD_q7AuEkiVded4PYUp7502AQlGtKmnQ&s=10" group-title="EL GRAN HERMANO (CHILE) 2",PRINCIPAL
 http://nousplayer.io:8880/robertogarci4/017261/1285296
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c8/Canal_10_Uruguay_Logo_1960.webp?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="EL GRAN HERMANO (URUGUAY) 2",CANAL 10
-http://nousplayer.io:8880/robertogarci4/017261/1218122
 
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBNUb43UxJLiiD_q7AuEkiVded4PYUp7502AQlGtKmnQ&s=10" group-title="EL GRAN HERMANO (URUGUAY) 3",PRINCIPAL
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBNUb43UxJLiiD_q7AuEkiVded4PYUp7502AQlGtKmnQ&s=10" group-title="EL GRAN HERMANO (CHILE) 3",PRINCIPAL
 http://nousplayer.io:8880/Esteban222/Correa222/1285296
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c8/Canal_10_Uruguay_Logo_1960.webp?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="EL GRAN HERMANO (URUGUAY) 3",CANAL 10
-http://nousplayer.io:8880/Esteban222/Correa222/1218122
 
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBNUb43UxJLiiD_q7AuEkiVded4PYUp7502AQlGtKmnQ&s=10" group-title="EL GRAN HERMANO (URUGUAY) 4",PRINCIPAL
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBNUb43UxJLiiD_q7AuEkiVded4PYUp7502AQlGtKmnQ&s=10" group-title="EL GRAN HERMANO (CHILE) 4",PRINCIPAL
 http://nousplayer.io:8880/osvaldoserga/os4112021/1285296
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c8/Canal_10_Uruguay_Logo_1960.webp?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="EL GRAN HERMANO (URUGUAY) 4",CANAL 10
-http://nousplayer.io:8880/osvaldoserga/os4112021/1218122
 
 
 
