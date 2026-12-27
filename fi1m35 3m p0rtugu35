@@ -1,49 +1,100 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Nada Entre Nós" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rfawOwTzIEDoBIVgNxpXtrvngus.jpg" group-title="Filmes | Lancamentos",Nada Entre Nós
+
+#EXTINF:-1 tvg-name="" tvg-logo="https://image.tmdb.org/t/p/original/wQHq1gOipeDJ6GJTB3dQWVJMICN.jpg" group-title="Filmes | 2026",O anjo da liberdade
+http://opcional.eu/movie/XaD98b/Wdj36F/412591.mp4
+#EXTINF:-1 tvg-name="" tvg-logo="https://image.tmdb.org/t/p/original/wLc9BSdBqf2wz0tLRlWPg7x9gmZ.jpg" group-title="Filmes | 2026",Escorpião
+http://opcional.eu/movie/XaD98b/Wdj36F/412349.mp4
+#EXTINF:-1 tvg-name="" tvg-logo="https://image.tmdb.org/t/p/original/a4iq22ikbcICABQEvPbbABvI5Rf.jpg" group-title="Filmes | 2026",As novas desventuras de Cliff Booth
+http://opcional.eu/movie/XaD98b/Wdj36F/412293.mp4
+#EXTINF:-1 tvg-name="" tvg-logo="https://image.tmdb.org/t/p/original/sudM1v7QIBplgYGexydNv7ZMLxr.jpg" group-title="Filmes | 2026",Se eu fosse voçê 3
+http://opcional.eu/movie/XaD98b/Wdj36F/412290.mp4
+#EXTINF:-1 tvg-name="" tvg-logo="https://image.tmdb.org/t/p/original/l6V0b3V7o6qmAGJiUnEeqbbcvPU.jpg" group-title="Filmes | 2026",Enclausurada
+http://opcional.eu/movie/XaD98b/Wdj36F/412281.mp4
+#EXTINF:-1 tvg-name="" tvg-logo="https://image.tmdb.org/t/p/original/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg" group-title="Filmes | 2026",O Gatola da cartola
+http://opcional.eu/movie/XaD98b/Wdj36F/411795.mp4
+#EXTINF:-1 tvg-name="" tvg-logo="https://image.tmdb.org/t/p/original/tVkyeszGwf4dHzyR1zNZGG6bQnY.jpg" group-title="Filmes | 2026",Tornado de fogo
+http://opcional.eu/movie/XaD98b/Wdj36F/411775.mp4
+#EXTINF:-1 tvg-name="" tvg-logo="https://image.tmdb.org/t/p/original/9NDk9wuvPjwXxB9oKS57t7MZbo9.jpg" group-title="Filmes | 2026",Quando o mundo para
+http://opcional.eu/movie/XaD98b/Wdj36F/411431.mp4
+#EXTINF:-1 tvg-name="" tvg-logo="https://image.tmdb.org/t/p/original/rYgEah9dXy0iMEj4S15AwJv0dZ6.jpg" group-title="Filmes | 2026",Os rivais de Amziah King
+http://opcional.eu/movie/XaD98b/Wdj36F/411257.mp4
+#EXTINF:-1 tvg-name="" tvg-logo="https://image.tmdb.org/t/p/original/zCxXAXl4npRYNllgUDA2ik52uu7.jpg" group-title="Filmes | 2026",Operação Teerã
+http://opcional.eu/movie/XaD98b/Wdj36F/411253.mp4
+#EXTINF:-1 tvg-name="" tvg-logo="https://image.tmdb.org/t/p/original/cmWmihqGP7YBqxMkpxti1rv8tXt.jpg" group-title="Filmes | 2026",The Chosen: Os três Reis
+http://opcional.eu/movie/XaD98b/Wdj36F/411251.mp4
+#EXTINF:-1 tvg-name="" tvg-logo="https://image.tmdb.org/t/p/original/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg" group-title="Filmes | 2026",12 encontros antes do Natal
+http://opcional.eu/movie/XaD98b/Wdj36F/411249.mp4
+#EXTINF:-1 tvg-name="" tvg-logo="https://image.tmdb.org/t/p/original/rwh05b4bVJkzroRdGi3gyax5rjx.jpg" group-title="Filmes | 2026",Três horas para viver
+http://opcional.eu/movie/XaD98b/Wdj36F/411245.mp4
+#EXTINF:-1 tvg-name="" tvg-logo="https://image.tmdb.org/t/p/original/70yi4LfdrJHnwA6lte8cNmsoWrD.jpg" group-title="Filmes | 2026",Return to Santa
+http://opcional.eu/movie/XaD98b/Wdj36F/411242.mp4
+#EXTINF:-1 tvg-name="" tvg-logo="https://image.tmdb.org/t/p/original/tW8x5twKFnv7dDu8LBrYXRnkfsF.jpg" group-title="Filmes | 2026",Papagaios 
+http://opcional.eu/movie/XaD98b/Wdj36F/411238.mp4
+#EXTINF:-1 tvg-name="" tvg-logo="https://image.tmdb.org/t/p/original/2CBuuC4fjo29RoOzW3yZLQ3hmZP.jpg" group-title="Filmes | 2026",Os crentes 
+http://opcional.eu/movie/XaD98b/Wdj36F/411237.mp4
+#EXTINF:-1 tvg-name="" tvg-logo="https://image.tmdb.org/t/p/original/4WReHRwd4BaBUwEpNUSaNL4Qm4a.jpg" group-title="Filmes | 2026",Felicidades 
+http://opcional.eu/movie/XaD98b/Wdj36F/411215.mp4
+#EXTINF:-1 tvg-name="" tvg-logo="https://image.tmdb.org/t/p/original/11zuOARMlyXJahBbRFSX93rPdMz.jpg" group-title="Filmes | 2026",Roubo pelos mares 2
+http://opcional.eu/movie/XaD98b/Wdj36F/411213.mp4
+#EXTINF:-1 tvg-name="" tvg-logo="https://image.tmdb.org/t/p/original/deFF3LEtvXlvLJJ4P4cd3WhxxPr.jpg" group-title="Filmes | 2026",Motoqueiro
+http://opcional.eu/movie/XaD98b/Wdj36F/411211.mp4
+#EXTINF:-1 tvg-name="" tvg-logo="https://image.tmdb.org/t/p/original/cPpwd6XrWucLWcyNmWUx1QuEGiq.jpg" group-title="Filmes | 2026",Outro fiasco de férias
+http://opcional.eu/movie/XaD98b/Wdj36F/411209.mp4
+#EXTINF:-1 tvg-name="" tvg-logo="https://image.tmdb.org/t/p/original/yiazMVDZ5Y5OTC1ouO6bbSRhNLn.jpg" group-title="Filmes | 2026",A season of promises
+http://opcional.eu/movie/XaD98b/Wdj36F/411204.mp4
+#EXTINF:-1 tvg-name="" tvg-logo="https://image.tmdb.org/t/p/original/1OgMcAQgyBgrsoIQSTfS6zyaSFQ.jpg" group-title="Filmes | 2026",Hershey
+http://opcional.eu/movie/XaD98b/Wdj36F/411179.mp4
+#EXTINF:-1 tvg-name="" tvg-logo="https://image.tmdb.org/t/p/original/drP9mZNl71RjIkQC5ga5OQzKEdK.jpg" group-title="Filmes | 2026",Os campeões
+http://opcional.eu/movie/XaD98b/Wdj36F/411172.mp4
+#EXTINF:-1 tvg-name="" tvg-logo="https://image.tmdb.org/t/p/original/58g3PjU11nBszOWc836lC8t2Mzi.jpg" group-title="Filmes | 2026",Sua mãe, sua mãe, sua mãe
+http://opcional.eu/movie/XaD98b/Wdj36F/411157.mp4
+#EXTINF:-1 tvg-name="" tvg-logo="https://image.tmdb.org/t/p/original/oLrpALaHOuTIgc4xyCCD8nwAmHo.jpg" group-title="Filmes | 2026",A Colecionadora
+http://opcional.eu/movie/XaD98b/Wdj36F/402985.mp4
+#EXTINF:-1 tvg-name="Nada Entre Nós" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rfawOwTzIEDoBIVgNxpXtrvngus.jpg" group-title="Filmes | 2026",Nada Entre Nós
 http://opcional.eu/movie/XaD98b/Wdj36F/387505.mp4
 #EXTINF:-1 tvg-name="Nada Entre Nós" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rfawOwTzIEDoBIVgNxpXtrvngus.jpg" group-title="Filmes | Romance",Nada Entre Nós
 http://opcional.eu/movie/XaD98b/Wdj36F/387505.mp4
 #EXTINF:-1 tvg-name="Nada Entre Nós [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rfawOwTzIEDoBIVgNxpXtrvngus.jpg" group-title="Filmes | Legendados",Nada Entre Nós [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/387504.mp4
-#EXTINF:-1 tvg-name="Heartstopper Para Sempre" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jGF0ildbQqtOFFz9BSsqpdikb60.jpg" group-title="Filmes | Lancamentos",Heartstopper Para Sempre
+#EXTINF:-1 tvg-name="Heartstopper Para Sempre" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jGF0ildbQqtOFFz9BSsqpdikb60.jpg" group-title="Filmes | 2026",Heartstopper Para Sempre
 http://opcional.eu/movie/XaD98b/Wdj36F/387503.mp4
 #EXTINF:-1 tvg-name="Heartstopper Para Sempre" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jGF0ildbQqtOFFz9BSsqpdikb60.jpg" group-title="Filmes | Romance",Heartstopper Para Sempre
 http://opcional.eu/movie/XaD98b/Wdj36F/387503.mp4
 #EXTINF:-1 tvg-name="Heartstopper Para Sempre [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jGF0ildbQqtOFFz9BSsqpdikb60.jpg" group-title="Filmes | Legendados",Heartstopper Para Sempre [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/387502.mp4
-#EXTINF:-1 tvg-name="Desejo" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6iToFU4GaJz4OlLMx34v3VWV7JE.jpg" group-title="Filmes | Lancamentos",Desejo
+#EXTINF:-1 tvg-name="Desejo" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6iToFU4GaJz4OlLMx34v3VWV7JE.jpg" group-title="Filmes | 2026",Desejo
 http://opcional.eu/movie/XaD98b/Wdj36F/387501.mp4
 #EXTINF:-1 tvg-name="Desejo" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6iToFU4GaJz4OlLMx34v3VWV7JE.jpg" group-title="Filmes | Suspense",Desejo
 http://opcional.eu/movie/XaD98b/Wdj36F/387501.mp4
 #EXTINF:-1 tvg-name="Desejo [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6iToFU4GaJz4OlLMx34v3VWV7JE.jpg" group-title="Filmes | Legendados",Desejo [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/387500.mp4
-#EXTINF:-1 tvg-name="Descendentes: País das Maravilhas Malvado" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eAwtbyR9wIaYoEUozTQjlu7KhgN.jpg" group-title="Filmes | Lancamentos",Descendentes: País das Maravilhas Malvado
+#EXTINF:-1 tvg-name="Descendentes: País das Maravilhas Malvado" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eAwtbyR9wIaYoEUozTQjlu7KhgN.jpg" group-title="Filmes | 2026",Descendentes: País das Maravilhas Malvado
 http://opcional.eu/movie/XaD98b/Wdj36F/387499.mp4
 #EXTINF:-1 tvg-name="Descendentes: País das Maravilhas Malvado" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eAwtbyR9wIaYoEUozTQjlu7KhgN.jpg" group-title="Filmes | Comedia",Descendentes: País das Maravilhas Malvado
 http://opcional.eu/movie/XaD98b/Wdj36F/387499.mp4
 #EXTINF:-1 tvg-name="Descendentes: País das Maravilhas Malvado [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eAwtbyR9wIaYoEUozTQjlu7KhgN.jpg" group-title="Filmes | Legendados",Descendentes: País das Maravilhas Malvado [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/387498.mp4
-#EXTINF:-1 tvg-name="Barba Ensopada de Sangue" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8yDd2WJE3P1WInfcnGRdXiYK2pI.jpg" group-title="Filmes | Lancamentos",Barba Ensopada de Sangue
+#EXTINF:-1 tvg-name="Barba Ensopada de Sangue" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8yDd2WJE3P1WInfcnGRdXiYK2pI.jpg" group-title="Filmes | 2026",Barba Ensopada de Sangue
 http://opcional.eu/movie/XaD98b/Wdj36F/387497.mp4
 #EXTINF:-1 tvg-name="Barba Ensopada de Sangue" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8yDd2WJE3P1WInfcnGRdXiYK2pI.jpg" group-title="Filmes | Nacionais",Barba Ensopada de Sangue
 http://opcional.eu/movie/XaD98b/Wdj36F/387497.mp4
 #EXTINF:-1 tvg-name="Barba Ensopada de Sangue [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8yDd2WJE3P1WInfcnGRdXiYK2pI.jpg" group-title="Filmes | Legendados",Barba Ensopada de Sangue [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/387496.mp4
-#EXTINF:-1 tvg-name="23.000 Vidas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iABvE2vyn7ZorgMlDqtIElpDaLn.jpg" group-title="Filmes | Lancamentos",23.000 Vidas
+#EXTINF:-1 tvg-name="23.000 Vidas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iABvE2vyn7ZorgMlDqtIElpDaLn.jpg" group-title="Filmes | 2026",23.000 Vidas
 http://opcional.eu/movie/XaD98b/Wdj36F/387495.mp4
 #EXTINF:-1 tvg-name="23.000 Vidas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iABvE2vyn7ZorgMlDqtIElpDaLn.jpg" group-title="Filmes | Drama",23.000 Vidas
 http://opcional.eu/movie/XaD98b/Wdj36F/387495.mp4
 #EXTINF:-1 tvg-name="23.000 Vidas [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iABvE2vyn7ZorgMlDqtIElpDaLn.jpg" group-title="Filmes | Legendados",23.000 Vidas [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/387494.mp4
-#EXTINF:-1 tvg-name="Arame Farpado" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zuP1ceOjJ43KfieGccBbvZsR9sg.jpg" group-title="Filmes | Lancamentos",Arame Farpado
+#EXTINF:-1 tvg-name="Arame Farpado" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zuP1ceOjJ43KfieGccBbvZsR9sg.jpg" group-title="Filmes | 2026",Arame Farpado
 http://opcional.eu/movie/XaD98b/Wdj36F/387488.mp4
 #EXTINF:-1 tvg-name="Arame Farpado" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zuP1ceOjJ43KfieGccBbvZsR9sg.jpg" group-title="Filmes | Nacionais",Arame Farpado
 http://opcional.eu/movie/XaD98b/Wdj36F/387488.mp4
-#EXTINF:-1 tvg-name="O Meu, O Seu, O Nosso Natal" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kLp3P3eQnXgQSdPDkNYW9T2MNyX.jpg" group-title="Filmes | Lancamentos",O Meu, O Seu, O Nosso Natal
+#EXTINF:-1 tvg-name="O Meu, O Seu, O Nosso Natal" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kLp3P3eQnXgQSdPDkNYW9T2MNyX.jpg" group-title="Filmes | 2026",O Meu, O Seu, O Nosso Natal
 http://opcional.eu/movie/XaD98b/Wdj36F/387487.mp4
 #EXTINF:-1 tvg-name="O Meu, O Seu, O Nosso Natal" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kLp3P3eQnXgQSdPDkNYW9T2MNyX.jpg" group-title="Filmes | Nacionais",O Meu, O Seu, O Nosso Natal
 http://opcional.eu/movie/XaD98b/Wdj36F/387487.mp4
-#EXTINF:-1 tvg-name="Menudas piezas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/epxMmvLaQmInLeRNOIMfRaJrhSZ.jpg" group-title="Filmes | Lancamentos",Menudas piezas
+#EXTINF:-1 tvg-name="Menudas piezas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/epxMmvLaQmInLeRNOIMfRaJrhSZ.jpg" group-title="Filmes | 2026",Menudas piezas
 http://opcional.eu/movie/XaD98b/Wdj36F/387486.mp4
 #EXTINF:-1 tvg-name="Menudas piezas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/epxMmvLaQmInLeRNOIMfRaJrhSZ.jpg" group-title="Filmes | Comedia",Menudas piezas
 http://opcional.eu/movie/XaD98b/Wdj36F/387486.mp4
@@ -51,19 +102,19 @@ http://opcional.eu/movie/XaD98b/Wdj36F/387486.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/387485.mp4
 #EXTINF:-1 tvg-name="Chopin, Uma Sonata em Paris [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uSF9pPcijhPpe1hPS2L5TTSYW2o.jpg" group-title="Filmes | Legendados",Chopin, Uma Sonata em Paris [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/387433.mp4
-#EXTINF:-1 tvg-name="Chopin, Uma Sonata em Paris" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uSF9pPcijhPpe1hPS2L5TTSYW2o.jpg" group-title="Filmes | Lancamentos",Chopin, Uma Sonata em Paris
+#EXTINF:-1 tvg-name="Chopin, Uma Sonata em Paris" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uSF9pPcijhPpe1hPS2L5TTSYW2o.jpg" group-title="Filmes | 2026",Chopin, Uma Sonata em Paris
 http://opcional.eu/movie/XaD98b/Wdj36F/387431.mp4
 #EXTINF:-1 tvg-name="Chopin, Uma Sonata em Paris" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uSF9pPcijhPpe1hPS2L5TTSYW2o.jpg" group-title="Filmes | Drama",Chopin, Uma Sonata em Paris
 http://opcional.eu/movie/XaD98b/Wdj36F/387431.mp4
 #EXTINF:-1 tvg-name="Backrooms: Um Não-Lugar 4K [DV][HDR]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qEl4BDBTGnhLiadZx0c9nHM8vBF.jpg" group-title="Filmes | 4K",Backrooms: Um Não-Lugar 4K [DV][HDR]
 http://opcional.eu/movie/XaD98b/Wdj36F/387424.mp4
-#EXTINF:-1 tvg-name="Eu Antes de Mim" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vtkBMypS0P8tBS1eLJC8Kwu5iDC.jpg" group-title="Filmes | Lancamentos",Eu Antes de Mim
+#EXTINF:-1 tvg-name="Eu Antes de Mim" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vtkBMypS0P8tBS1eLJC8Kwu5iDC.jpg" group-title="Filmes | 2026",Eu Antes de Mim
 http://opcional.eu/movie/XaD98b/Wdj36F/387409.mp4
 #EXTINF:-1 tvg-name="Eu Antes de Mim" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vtkBMypS0P8tBS1eLJC8Kwu5iDC.jpg" group-title="Filmes | Drama",Eu Antes de Mim
 http://opcional.eu/movie/XaD98b/Wdj36F/387409.mp4
 #EXTINF:-1 tvg-name="Eu Antes de Mim [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vtkBMypS0P8tBS1eLJC8Kwu5iDC.jpg" group-title="Filmes | Legendados",Eu Antes de Mim [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/387408.mp4
-#EXTINF:-1 tvg-name="O Aniversário" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7NjwRKKwTGQnBKAYnDBDKjLSzCP.jpg" group-title="Filmes | Lancamentos",O Aniversário
+#EXTINF:-1 tvg-name="O Aniversário" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7NjwRKKwTGQnBKAYnDBDKjLSzCP.jpg" group-title="Filmes | 2026",O Aniversário
 http://opcional.eu/movie/XaD98b/Wdj36F/387406.mp4
 #EXTINF:-1 tvg-name="O Aniversário" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7NjwRKKwTGQnBKAYnDBDKjLSzCP.jpg" group-title="Filmes | Suspense",O Aniversário
 http://opcional.eu/movie/XaD98b/Wdj36F/387406.mp4
@@ -73,11 +124,11 @@ http://opcional.eu/movie/XaD98b/Wdj36F/387405.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/387401.mp4
 #EXTINF:-1 tvg-name="Pai em Tempo Integral 4K [HDR]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k2TdrNWJHWpdTYZaJivu8bk5KAF.jpg" group-title="Filmes | 4K",Pai em Tempo Integral 4K [HDR]
 http://opcional.eu/movie/XaD98b/Wdj36F/387399.mp4
-#EXTINF:-1 tvg-name="Golpe Explosivo" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9ZxbfDA3OCcwAFwIgOGC4Rauogn.jpg" group-title="Filmes | Lancamentos",Golpe Explosivo
+#EXTINF:-1 tvg-name="Golpe Explosivo" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9ZxbfDA3OCcwAFwIgOGC4Rauogn.jpg" group-title="Filmes | 2026",Golpe Explosivo
 http://opcional.eu/movie/XaD98b/Wdj36F/387398.mp4
 #EXTINF:-1 tvg-name="Golpe Explosivo" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9ZxbfDA3OCcwAFwIgOGC4Rauogn.jpg" group-title="Filmes | Acao",Golpe Explosivo
 http://opcional.eu/movie/XaD98b/Wdj36F/387398.mp4
-#EXTINF:-1 tvg-name="Backrooms: Um Não-Lugar" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qEl4BDBTGnhLiadZx0c9nHM8vBF.jpg" group-title="Filmes | Lancamentos",Backrooms: Um Não-Lugar
+#EXTINF:-1 tvg-name="Backrooms: Um Não-Lugar" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qEl4BDBTGnhLiadZx0c9nHM8vBF.jpg" group-title="Filmes | 2026",Backrooms: Um Não-Lugar
 http://opcional.eu/movie/XaD98b/Wdj36F/387397.mp4
 #EXTINF:-1 tvg-name="Backrooms: Um Não-Lugar" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qEl4BDBTGnhLiadZx0c9nHM8vBF.jpg" group-title="Filmes | Terror",Backrooms: Um Não-Lugar
 http://opcional.eu/movie/XaD98b/Wdj36F/387397.mp4
@@ -89,7 +140,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/387365.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/387353.mp4
 #EXTINF:-1 tvg-name="Bons Companheiros [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mr36VdEQw2Un3hiQ8ozPzXnVRy7.jpg" group-title="Filmes | Legendados",Bons Companheiros [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/387334.mp4
-#EXTINF:-1 tvg-name="Bons Companheiros" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mr36VdEQw2Un3hiQ8ozPzXnVRy7.jpg" group-title="Filmes | Lancamentos",Bons Companheiros
+#EXTINF:-1 tvg-name="Bons Companheiros" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mr36VdEQw2Un3hiQ8ozPzXnVRy7.jpg" group-title="Filmes | 2026",Bons Companheiros
 http://opcional.eu/movie/XaD98b/Wdj36F/387333.mp4
 #EXTINF:-1 tvg-name="Bons Companheiros" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mr36VdEQw2Un3hiQ8ozPzXnVRy7.jpg" group-title="Filmes | Acao",Bons Companheiros
 http://opcional.eu/movie/XaD98b/Wdj36F/387333.mp4
@@ -101,35 +152,35 @@ http://opcional.eu/movie/XaD98b/Wdj36F/387315.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/387314.mp4
 #EXTINF:-1 tvg-name="Uma Aventura Gigante [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Aayn0BuqROMfgKWrOVWxEc4aZ0X.jpg" group-title="Filmes | Legendados",Uma Aventura Gigante [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/387313.mp4
-#EXTINF:-1 tvg-name="Pai em Tempo Integral" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wVwzSsmKWsYKC79vym7jAEHU2wF.jpg" group-title="Filmes | Lancamentos",Pai em Tempo Integral
+#EXTINF:-1 tvg-name="Pai em Tempo Integral" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wVwzSsmKWsYKC79vym7jAEHU2wF.jpg" group-title="Filmes | 2026",Pai em Tempo Integral
 http://opcional.eu/movie/XaD98b/Wdj36F/387286.mp4
 #EXTINF:-1 tvg-name="Pai em Tempo Integral" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wVwzSsmKWsYKC79vym7jAEHU2wF.jpg" group-title="Filmes | Comedia",Pai em Tempo Integral
 http://opcional.eu/movie/XaD98b/Wdj36F/387286.mp4
 #EXTINF:-1 tvg-name="Pai em Tempo Integral [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wVwzSsmKWsYKC79vym7jAEHU2wF.jpg" group-title="Filmes | Legendados",Pai em Tempo Integral [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/387285.mp4
-#EXTINF:-1 tvg-name="SHOGUN'S NINJA-将軍乃忍者-" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yYlePTFBWKpypkEh2Z13jzr2rY0.jpg" group-title="Filmes | Lancamentos",SHOGUN'S NINJA-将軍乃忍者-
+#EXTINF:-1 tvg-name="SHOGUN'S NINJA-将軍乃忍者-" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yYlePTFBWKpypkEh2Z13jzr2rY0.jpg" group-title="Filmes | 2026",SHOGUN'S NINJA-将軍乃忍者-
 http://opcional.eu/movie/XaD98b/Wdj36F/387284.mp4
 #EXTINF:-1 tvg-name="SHOGUN'S NINJA-将軍乃忍者-" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yYlePTFBWKpypkEh2Z13jzr2rY0.jpg" group-title="Filmes | Acao",SHOGUN'S NINJA-将軍乃忍者-
 http://opcional.eu/movie/XaD98b/Wdj36F/387284.mp4
 #EXTINF:-1 tvg-name="SHOGUN'S NINJA-将軍乃忍者- [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yYlePTFBWKpypkEh2Z13jzr2rY0.jpg" group-title="Filmes | Legendados",SHOGUN'S NINJA-将軍乃忍者- [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/387283.mp4
-#EXTINF:-1 tvg-name="Armadilha Mortal" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n6vegYWdGHiumr8fWODZ8SP6vjw.jpg" group-title="Filmes | Lancamentos",Armadilha Mortal
+#EXTINF:-1 tvg-name="Armadilha Mortal" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n6vegYWdGHiumr8fWODZ8SP6vjw.jpg" group-title="Filmes | 2026",Armadilha Mortal
 http://opcional.eu/movie/XaD98b/Wdj36F/387282.mp4
 #EXTINF:-1 tvg-name="Armadilha Mortal" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n6vegYWdGHiumr8fWODZ8SP6vjw.jpg" group-title="Filmes | Acao",Armadilha Mortal
 http://opcional.eu/movie/XaD98b/Wdj36F/387282.mp4
 #EXTINF:-1 tvg-name="Armadilha Mortal [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n6vegYWdGHiumr8fWODZ8SP6vjw.jpg" group-title="Filmes | Legendados",Armadilha Mortal [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/387281.mp4
-#EXTINF:-1 tvg-name="O Melhor Amigo" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vEhj1fS3hcGgHNEyAEzNi08b1IN.jpg" group-title="Filmes | Lancamentos",O Melhor Amigo
+#EXTINF:-1 tvg-name="O Melhor Amigo" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vEhj1fS3hcGgHNEyAEzNi08b1IN.jpg" group-title="Filmes | 2026",O Melhor Amigo
 http://opcional.eu/movie/XaD98b/Wdj36F/387280.mp4
 #EXTINF:-1 tvg-name="O Melhor Amigo" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vEhj1fS3hcGgHNEyAEzNi08b1IN.jpg" group-title="Filmes | Nacionais",O Melhor Amigo
 http://opcional.eu/movie/XaD98b/Wdj36F/387280.mp4
-#EXTINF:-1 tvg-name="King Ivory: Vício das Ruas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tcLnCy7fWFbucfPUBu0fGplftAW.jpg" group-title="Filmes | Lancamentos",King Ivory: Vício das Ruas
+#EXTINF:-1 tvg-name="King Ivory: Vício das Ruas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tcLnCy7fWFbucfPUBu0fGplftAW.jpg" group-title="Filmes | 2026",King Ivory: Vício das Ruas
 http://opcional.eu/movie/XaD98b/Wdj36F/387279.mp4
 #EXTINF:-1 tvg-name="King Ivory: Vício das Ruas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tcLnCy7fWFbucfPUBu0fGplftAW.jpg" group-title="Filmes | Crime",King Ivory: Vício das Ruas
 http://opcional.eu/movie/XaD98b/Wdj36F/387279.mp4
 #EXTINF:-1 tvg-name="King Ivory: Vício das Ruas [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tcLnCy7fWFbucfPUBu0fGplftAW.jpg" group-title="Filmes | Legendados",King Ivory: Vício das Ruas [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/387278.mp4
-#EXTINF:-1 tvg-name="Ardente Vingança" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9qrWHR8GUJOO95jHeG0jDTTF1m7.jpg" group-title="Filmes | Lancamentos",Ardente Vingança
+#EXTINF:-1 tvg-name="Ardente Vingança" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9qrWHR8GUJOO95jHeG0jDTTF1m7.jpg" group-title="Filmes | 2026",Ardente Vingança
 http://opcional.eu/movie/XaD98b/Wdj36F/387277.mp4
 #EXTINF:-1 tvg-name="Ardente Vingança" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9qrWHR8GUJOO95jHeG0jDTTF1m7.jpg" group-title="Filmes | Drama",Ardente Vingança
 http://opcional.eu/movie/XaD98b/Wdj36F/387277.mp4
@@ -271,7 +322,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/387030.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/387029.mp4
 #EXTINF:-1 tvg-name="300 [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/auVn38xLZRTlogkwFuS4Ikeiwrl.jpg" group-title="Filmes | Legendados",300 [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/387028.mp4
-#EXTINF:-1 tvg-name="Golden Kamuy 3 - Invasão a Prisão Abashiri" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/clYkNUIdjFhe1PJGYiFEBepyy6k.jpg" group-title="Filmes | Lancamentos",Golden Kamuy 3 - Invasão a Prisão Abashiri
+#EXTINF:-1 tvg-name="Golden Kamuy 3 - Invasão a Prisão Abashiri" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/clYkNUIdjFhe1PJGYiFEBepyy6k.jpg" group-title="Filmes | 2026",Golden Kamuy 3 - Invasão a Prisão Abashiri
 http://opcional.eu/movie/XaD98b/Wdj36F/386960.mp4
 #EXTINF:-1 tvg-name="Golden Kamuy 3 - Invasão a Prisão Abashiri" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/clYkNUIdjFhe1PJGYiFEBepyy6k.jpg" group-title="Filmes | Acao",Golden Kamuy 3 - Invasão a Prisão Abashiri
 http://opcional.eu/movie/XaD98b/Wdj36F/386960.mp4
@@ -281,13 +332,13 @@ http://opcional.eu/movie/XaD98b/Wdj36F/386959.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/386956.mp4
 #EXTINF:-1 tvg-name="A Vida Que Eu Quero [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bi7hRJ3afbv27clei4qIqV4k5FW.jpg" group-title="Filmes | Legendados",A Vida Que Eu Quero [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/386939.mp4
-#EXTINF:-1 tvg-name="A Vida Que Eu Quero" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bi7hRJ3afbv27clei4qIqV4k5FW.jpg" group-title="Filmes | Lancamentos",A Vida Que Eu Quero
+#EXTINF:-1 tvg-name="A Vida Que Eu Quero" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bi7hRJ3afbv27clei4qIqV4k5FW.jpg" group-title="Filmes | 2026",A Vida Que Eu Quero
 http://opcional.eu/movie/XaD98b/Wdj36F/386938.mp4
 #EXTINF:-1 tvg-name="A Vida Que Eu Quero" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bi7hRJ3afbv27clei4qIqV4k5FW.jpg" group-title="Filmes | Comedia",A Vida Que Eu Quero
 http://opcional.eu/movie/XaD98b/Wdj36F/386938.mp4
 #EXTINF:-1 tvg-name="Resgatando o Espírito de Natal [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eSmZM2Ac5pvO6H5iieZmaTSWCJr.jpg" group-title="Filmes | Legendados",Resgatando o Espírito de Natal [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/386935.mp4
-#EXTINF:-1 tvg-name="O Verdadeiro Sentido do Natal" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cerKpX1lZRtbpugmmLUJBIUTrFC.jpg" group-title="Filmes | Lancamentos",O Verdadeiro Sentido do Natal
+#EXTINF:-1 tvg-name="O Verdadeiro Sentido do Natal" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cerKpX1lZRtbpugmmLUJBIUTrFC.jpg" group-title="Filmes | 2026",O Verdadeiro Sentido do Natal
 http://opcional.eu/movie/XaD98b/Wdj36F/386930.mp4
 #EXTINF:-1 tvg-name="O Verdadeiro Sentido do Natal" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cerKpX1lZRtbpugmmLUJBIUTrFC.jpg" group-title="Filmes | Romance",O Verdadeiro Sentido do Natal
 http://opcional.eu/movie/XaD98b/Wdj36F/386930.mp4
@@ -297,7 +348,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/386929.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/386928.mp4
 #EXTINF:-1 tvg-name="Susana y Elvira: Sin plan B [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fwIF80Lf017RyGKUMGgn37eRCg3.jpg" group-title="Filmes | Legendados",Susana y Elvira: Sin plan B [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/386922.mp4
-#EXTINF:-1 tvg-name="Susana y Elvira: Sin plan B" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fwIF80Lf017RyGKUMGgn37eRCg3.jpg" group-title="Filmes | Lancamentos",Susana y Elvira: Sin plan B
+#EXTINF:-1 tvg-name="Susana y Elvira: Sin plan B" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fwIF80Lf017RyGKUMGgn37eRCg3.jpg" group-title="Filmes | 2026",Susana y Elvira: Sin plan B
 http://opcional.eu/movie/XaD98b/Wdj36F/386920.mp4
 #EXTINF:-1 tvg-name="Susana y Elvira: Sin plan B" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fwIF80Lf017RyGKUMGgn37eRCg3.jpg" group-title="Filmes | Romance",Susana y Elvira: Sin plan B
 http://opcional.eu/movie/XaD98b/Wdj36F/386920.mp4
@@ -307,7 +358,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/386886.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/386874.mp4
 #EXTINF:-1 tvg-name="Trunfo 4K [DV][HDR]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gbg2dqK1zIvvSyTMaCJ4g22Pl9l.jpg" group-title="Filmes | 4K",Trunfo 4K [DV][HDR]
 http://opcional.eu/movie/XaD98b/Wdj36F/386869.mp4
-#EXTINF:-1 tvg-name="Um Pesadelo Maravilhoso" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yF2VjrEfU3C4hNCz4gCwKqXuy3J.jpg" group-title="Filmes | Lancamentos",Um Pesadelo Maravilhoso
+#EXTINF:-1 tvg-name="Um Pesadelo Maravilhoso" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yF2VjrEfU3C4hNCz4gCwKqXuy3J.jpg" group-title="Filmes | 2026",Um Pesadelo Maravilhoso
 http://opcional.eu/movie/XaD98b/Wdj36F/386865.mp4
 #EXTINF:-1 tvg-name="Um Pesadelo Maravilhoso" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yF2VjrEfU3C4hNCz4gCwKqXuy3J.jpg" group-title="Filmes | Drama",Um Pesadelo Maravilhoso
 http://opcional.eu/movie/XaD98b/Wdj36F/386865.mp4
@@ -329,7 +380,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/386849.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/386848.mp4
 #EXTINF:-1 tvg-name="El rectángulo de ángeles [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/m7fNUusKPO6hLUEbEazLj5GywsJ.jpg" group-title="Filmes | Legendados",El rectángulo de ángeles [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/386845.mp4
-#EXTINF:-1 tvg-name="Além dos Limites da Morte" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hOEUUE2FryvC1Fll5ZoaHm6aX3O.jpg" group-title="Filmes | Lancamentos",Além dos Limites da Morte
+#EXTINF:-1 tvg-name="Além dos Limites da Morte" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hOEUUE2FryvC1Fll5ZoaHm6aX3O.jpg" group-title="Filmes | 2026",Além dos Limites da Morte
 http://opcional.eu/movie/XaD98b/Wdj36F/386833.mp4
 #EXTINF:-1 tvg-name="Além dos Limites da Morte" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hOEUUE2FryvC1Fll5ZoaHm6aX3O.jpg" group-title="Filmes | Terror",Além dos Limites da Morte
 http://opcional.eu/movie/XaD98b/Wdj36F/386833.mp4
@@ -449,19 +500,19 @@ http://opcional.eu/movie/XaD98b/Wdj36F/386776.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/386775.mp4
 #EXTINF:-1 tvg-name="2067 [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7D430eqZj8y3oVkLFfsWXGRcpEG.jpg" group-title="Filmes | Legendados",2067 [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/386774.mp4
-#EXTINF:-1 tvg-name="19 Outra Vez" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/NAarJ6i1OJ4aEQKuM6Kw43i2nT.jpg" group-title="Filmes | Lancamentos",19 Outra Vez
+#EXTINF:-1 tvg-name="19 Outra Vez" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/NAarJ6i1OJ4aEQKuM6Kw43i2nT.jpg" group-title="Filmes | 2026",19 Outra Vez
 http://opcional.eu/movie/XaD98b/Wdj36F/386726.mp4
 #EXTINF:-1 tvg-name="19 Outra Vez" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/NAarJ6i1OJ4aEQKuM6Kw43i2nT.jpg" group-title="Filmes | Comedia",19 Outra Vez
 http://opcional.eu/movie/XaD98b/Wdj36F/386726.mp4
 #EXTINF:-1 tvg-name="19 Outra Vez [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/NAarJ6i1OJ4aEQKuM6Kw43i2nT.jpg" group-title="Filmes | Legendados",19 Outra Vez [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/386725.mp4
-#EXTINF:-1 tvg-name="A Busca pelo Ouro de Tom Sawyer" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zceLrHeYOgJHw1tw6MUi15N2NUz.jpg" group-title="Filmes | Lancamentos",A Busca pelo Ouro de Tom Sawyer
+#EXTINF:-1 tvg-name="A Busca pelo Ouro de Tom Sawyer" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zceLrHeYOgJHw1tw6MUi15N2NUz.jpg" group-title="Filmes | 2026",A Busca pelo Ouro de Tom Sawyer
 http://opcional.eu/movie/XaD98b/Wdj36F/386724.mp4
 #EXTINF:-1 tvg-name="A Busca pelo Ouro de Tom Sawyer" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zceLrHeYOgJHw1tw6MUi15N2NUz.jpg" group-title="Filmes | Acao",A Busca pelo Ouro de Tom Sawyer
 http://opcional.eu/movie/XaD98b/Wdj36F/386724.mp4
 #EXTINF:-1 tvg-name="A Busca pelo Ouro de Tom Sawyer [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zceLrHeYOgJHw1tw6MUi15N2NUz.jpg" group-title="Filmes | Legendados",A Busca pelo Ouro de Tom Sawyer [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/386723.mp4
-#EXTINF:-1 tvg-name="Naufrágio: O Pesadelo do Costa Concordia" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4LuFhKoO1NXZiB7R3Cu4Eiw1GWR.jpg" group-title="Filmes | Lancamentos",Naufrágio: O Pesadelo do Costa Concordia
+#EXTINF:-1 tvg-name="Naufrágio: O Pesadelo do Costa Concordia" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4LuFhKoO1NXZiB7R3Cu4Eiw1GWR.jpg" group-title="Filmes | 2026",Naufrágio: O Pesadelo do Costa Concordia
 http://opcional.eu/movie/XaD98b/Wdj36F/386722.mp4
 #EXTINF:-1 tvg-name="Naufrágio: O Pesadelo do Costa Concordia" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4LuFhKoO1NXZiB7R3Cu4Eiw1GWR.jpg" group-title="Documentarios",Naufrágio: O Pesadelo do Costa Concordia
 http://opcional.eu/movie/XaD98b/Wdj36F/386722.mp4
@@ -469,23 +520,23 @@ http://opcional.eu/movie/XaD98b/Wdj36F/386722.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/386721.mp4
 #EXTINF:-1 tvg-name="Onde Estiver Estarei: Uma Paixão Rubro-negra [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xU0dutVC6FP16oYhIXHuFaUZddw.jpg" group-title="Filmes | Legendados",Onde Estiver Estarei: Uma Paixão Rubro-negra [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/386720.mp4
-#EXTINF:-1 tvg-name="Onde Estiver Estarei: Uma Paixão Rubro-negra" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xU0dutVC6FP16oYhIXHuFaUZddw.jpg" group-title="Filmes | Lancamentos",Onde Estiver Estarei: Uma Paixão Rubro-negra
+#EXTINF:-1 tvg-name="Onde Estiver Estarei: Uma Paixão Rubro-negra" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xU0dutVC6FP16oYhIXHuFaUZddw.jpg" group-title="Filmes | 2026",Onde Estiver Estarei: Uma Paixão Rubro-negra
 http://opcional.eu/movie/XaD98b/Wdj36F/386719.mp4
 #EXTINF:-1 tvg-name="Onde Estiver Estarei: Uma Paixão Rubro-negra" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xU0dutVC6FP16oYhIXHuFaUZddw.jpg" group-title="Filmes | Nacionais",Onde Estiver Estarei: Uma Paixão Rubro-negra
 http://opcional.eu/movie/XaD98b/Wdj36F/386719.mp4
-#EXTINF:-1 tvg-name="O Gênio do Crime" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g3Ztdj2KM1WUvYrPzq2SKM8V3Sd.jpg" group-title="Filmes | Lancamentos",O Gênio do Crime
+#EXTINF:-1 tvg-name="O Gênio do Crime" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g3Ztdj2KM1WUvYrPzq2SKM8V3Sd.jpg" group-title="Filmes | 2026",O Gênio do Crime
 http://opcional.eu/movie/XaD98b/Wdj36F/386718.mp4
 #EXTINF:-1 tvg-name="O Gênio do Crime" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g3Ztdj2KM1WUvYrPzq2SKM8V3Sd.jpg" group-title="Filmes | Nacionais",O Gênio do Crime
 http://opcional.eu/movie/XaD98b/Wdj36F/386718.mp4
 #EXTINF:-1 tvg-name="Miguel Angel Blanco The 48 Hours That Changed Spain (2026) [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="Filmes | Legendados",Miguel Angel Blanco The 48 Hours That Changed Spain (2026) [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/386716.mp4
-#EXTINF:-1 tvg-name="Trunfo" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gbg2dqK1zIvvSyTMaCJ4g22Pl9l.jpg" group-title="Filmes | Lancamentos",Trunfo
+#EXTINF:-1 tvg-name="Trunfo" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gbg2dqK1zIvvSyTMaCJ4g22Pl9l.jpg" group-title="Filmes | 2026",Trunfo
 http://opcional.eu/movie/XaD98b/Wdj36F/386715.mp4
 #EXTINF:-1 tvg-name="Trunfo" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gbg2dqK1zIvvSyTMaCJ4g22Pl9l.jpg" group-title="Filmes | Drama",Trunfo
 http://opcional.eu/movie/XaD98b/Wdj36F/386715.mp4
 #EXTINF:-1 tvg-name="Trunfo [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gbg2dqK1zIvvSyTMaCJ4g22Pl9l.jpg" group-title="Filmes | Legendados",Trunfo [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/386714.mp4
-#EXTINF:-1 tvg-name="Boulevard" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fvk8wxyQXLlrBIMuglDxdMYLgBW.jpg" group-title="Filmes | Lancamentos",Boulevard
+#EXTINF:-1 tvg-name="Boulevard" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fvk8wxyQXLlrBIMuglDxdMYLgBW.jpg" group-title="Filmes | 2026",Boulevard
 http://opcional.eu/movie/XaD98b/Wdj36F/386713.mp4
 #EXTINF:-1 tvg-name="Boulevard" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fvk8wxyQXLlrBIMuglDxdMYLgBW.jpg" group-title="Filmes | Romance",Boulevard
 http://opcional.eu/movie/XaD98b/Wdj36F/386713.mp4
@@ -493,7 +544,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/386713.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/386712.mp4
 #EXTINF:-1 tvg-name="Boulevard 4K [HDR]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fvk8wxyQXLlrBIMuglDxdMYLgBW.jpg" group-title="Filmes | 4K",Boulevard 4K [HDR]
 http://opcional.eu/movie/XaD98b/Wdj36F/386711.mp4
-#EXTINF:-1 tvg-name="A Sociedade dos Assassinos" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/diBq6avbHjECxgYp9BOjucI2gg0.jpg" group-title="Filmes | Lancamentos",A Sociedade dos Assassinos
+#EXTINF:-1 tvg-name="A Sociedade dos Assassinos" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/diBq6avbHjECxgYp9BOjucI2gg0.jpg" group-title="Filmes | 2026",A Sociedade dos Assassinos
 http://opcional.eu/movie/XaD98b/Wdj36F/386710.mp4
 #EXTINF:-1 tvg-name="A Sociedade dos Assassinos" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/diBq6avbHjECxgYp9BOjucI2gg0.jpg" group-title="Filmes | Comedia",A Sociedade dos Assassinos
 http://opcional.eu/movie/XaD98b/Wdj36F/386710.mp4
@@ -501,7 +552,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/386710.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/386709.mp4
 #EXTINF:-1 tvg-name="Operação 49 [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pP7pwzsXnqCy6VbnsZJE5b2BJ1v.jpg" group-title="Filmes | Legendados",Operação 49 [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/386699.mp4
-#EXTINF:-1 tvg-name="Operação 49" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pP7pwzsXnqCy6VbnsZJE5b2BJ1v.jpg" group-title="Filmes | Lancamentos",Operação 49
+#EXTINF:-1 tvg-name="Operação 49" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pP7pwzsXnqCy6VbnsZJE5b2BJ1v.jpg" group-title="Filmes | 2026",Operação 49
 http://opcional.eu/movie/XaD98b/Wdj36F/386698.mp4
 #EXTINF:-1 tvg-name="Operação 49" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pP7pwzsXnqCy6VbnsZJE5b2BJ1v.jpg" group-title="Filmes | Drama",Operação 49
 http://opcional.eu/movie/XaD98b/Wdj36F/386698.mp4
@@ -509,7 +560,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/386698.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/386688.mp4
 #EXTINF:-1 tvg-name="Pee Nak 5 [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mGQBm9azvEO3cOQuZPhmH0QZiOb.jpg" group-title="Filmes | Legendados",Pee Nak 5 [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/386687.mp4
-#EXTINF:-1 tvg-name="Ангелы Ладоги" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sFNNi7wN5wZSzgxHebrZOpD1L2e.jpg" group-title="Filmes | Lancamentos",Ангелы Ладоги
+#EXTINF:-1 tvg-name="Ангелы Ладоги" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sFNNi7wN5wZSzgxHebrZOpD1L2e.jpg" group-title="Filmes | 2026",Ангелы Ладоги
 http://opcional.eu/movie/XaD98b/Wdj36F/386677.mp4
 #EXTINF:-1 tvg-name="Ангелы Ладоги" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sFNNi7wN5wZSzgxHebrZOpD1L2e.jpg" group-title="Filmes | Drama",Ангелы Ладоги
 http://opcional.eu/movie/XaD98b/Wdj36F/386677.mp4
@@ -517,13 +568,13 @@ http://opcional.eu/movie/XaD98b/Wdj36F/386677.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/386676.mp4
 #EXTINF:-1 tvg-name="Passageiro do Mal 4K [DV][HDR]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aSoOiatgMmXtDS3iwWD5hC2Rbyn.jpg" group-title="Filmes | 4K",Passageiro do Mal 4K [DV][HDR]
 http://opcional.eu/movie/XaD98b/Wdj36F/386655.mp4
-#EXTINF:-1 tvg-name="O Advogado de Deus" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gp2oOYYURxxVJScSq6FFKVXWOkL.jpg" group-title="Filmes | Lancamentos",O Advogado de Deus
+#EXTINF:-1 tvg-name="O Advogado de Deus" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gp2oOYYURxxVJScSq6FFKVXWOkL.jpg" group-title="Filmes | 2026",O Advogado de Deus
 http://opcional.eu/movie/XaD98b/Wdj36F/386654.mp4
 #EXTINF:-1 tvg-name="O Advogado de Deus" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gp2oOYYURxxVJScSq6FFKVXWOkL.jpg" group-title="Filmes | Nacionais",O Advogado de Deus
 http://opcional.eu/movie/XaD98b/Wdj36F/386654.mp4
 #EXTINF:-1 tvg-name="Um Pesadelo Maravilhoso [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5plgPtzwuIHUKMN044igzRkbd90.jpg" group-title="Filmes | Legendados",Um Pesadelo Maravilhoso [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/386647.mp4
-#EXTINF:-1 tvg-name="Sem Nada a Perder" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/j4Nxn1qwZjExIbUOu7jE7UZnPOC.jpg" group-title="Filmes | Lancamentos",Sem Nada a Perder
+#EXTINF:-1 tvg-name="Sem Nada a Perder" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/j4Nxn1qwZjExIbUOu7jE7UZnPOC.jpg" group-title="Filmes | 2026",Sem Nada a Perder
 http://opcional.eu/movie/XaD98b/Wdj36F/386627.mp4
 #EXTINF:-1 tvg-name="Sem Nada a Perder" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/j4Nxn1qwZjExIbUOu7jE7UZnPOC.jpg" group-title="Filmes | Drama",Sem Nada a Perder
 http://opcional.eu/movie/XaD98b/Wdj36F/386627.mp4
@@ -533,11 +584,11 @@ http://opcional.eu/movie/XaD98b/Wdj36F/386626.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/386611.mp4
 #EXTINF:-1 tvg-name="Midwinter Break [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vkMOruokVnD05xSiwI2hWBzG7UD.jpg" group-title="Filmes | Legendados",Midwinter Break [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/386608.mp4
-#EXTINF:-1 tvg-name="Midwinter Break" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vkMOruokVnD05xSiwI2hWBzG7UD.jpg" group-title="Filmes | Lancamentos",Midwinter Break
+#EXTINF:-1 tvg-name="Midwinter Break" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vkMOruokVnD05xSiwI2hWBzG7UD.jpg" group-title="Filmes | 2026",Midwinter Break
 http://opcional.eu/movie/XaD98b/Wdj36F/386607.mp4
 #EXTINF:-1 tvg-name="Midwinter Break" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vkMOruokVnD05xSiwI2hWBzG7UD.jpg" group-title="Filmes | Drama",Midwinter Break
 http://opcional.eu/movie/XaD98b/Wdj36F/386607.mp4
-#EXTINF:-1 tvg-name="Portões do Inferno" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1hHbYJTZmNmNv5zQBQqUhIHfKGR.jpg" group-title="Filmes | Lancamentos",Portões do Inferno
+#EXTINF:-1 tvg-name="Portões do Inferno" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1hHbYJTZmNmNv5zQBQqUhIHfKGR.jpg" group-title="Filmes | 2026",Portões do Inferno
 http://opcional.eu/movie/XaD98b/Wdj36F/386605.mp4
 #EXTINF:-1 tvg-name="Portões do Inferno" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1hHbYJTZmNmNv5zQBQqUhIHfKGR.jpg" group-title="Filmes | Terror",Portões do Inferno
 http://opcional.eu/movie/XaD98b/Wdj36F/386605.mp4
@@ -545,13 +596,13 @@ http://opcional.eu/movie/XaD98b/Wdj36F/386605.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/386604.mp4
 #EXTINF:-1 tvg-name="Tubarões de Perto com Bertie Gregory: Tubarão-martelo [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n8zyzS02nwHwUoxu5YpCUhvLM4X.jpg" group-title="Filmes | Legendados",Tubarões de Perto com Bertie Gregory: Tubarão-martelo [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/386539.mp4
-#EXTINF:-1 tvg-name="Tubarões de Perto com Bertie Gregory" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8WW6Ml13sUlIbvUKhud1oLdVNXE.jpg" group-title="Filmes | Lancamentos",Tubarões de Perto com Bertie Gregory
+#EXTINF:-1 tvg-name="Tubarões de Perto com Bertie Gregory" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8WW6Ml13sUlIbvUKhud1oLdVNXE.jpg" group-title="Filmes | 2026",Tubarões de Perto com Bertie Gregory
 http://opcional.eu/movie/XaD98b/Wdj36F/386520.mp4
 #EXTINF:-1 tvg-name="Tubarões de Perto com Bertie Gregory" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8WW6Ml13sUlIbvUKhud1oLdVNXE.jpg" group-title="Documentarios",Tubarões de Perto com Bertie Gregory
 http://opcional.eu/movie/XaD98b/Wdj36F/386520.mp4
 #EXTINF:-1 tvg-name="Tubarões de Perto com Bertie Gregory [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8WW6Ml13sUlIbvUKhud1oLdVNXE.jpg" group-title="Filmes | Legendados",Tubarões de Perto com Bertie Gregory [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/386519.mp4
-#EXTINF:-1 tvg-name="O Silêncio das Ostras" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fvuuMZP8dngNDFbcoCPuNh99Yk7.jpg" group-title="Filmes | Lancamentos",O Silêncio das Ostras
+#EXTINF:-1 tvg-name="O Silêncio das Ostras" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fvuuMZP8dngNDFbcoCPuNh99Yk7.jpg" group-title="Filmes | 2026",O Silêncio das Ostras
 http://opcional.eu/movie/XaD98b/Wdj36F/386518.mp4
 #EXTINF:-1 tvg-name="O Silêncio das Ostras" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fvuuMZP8dngNDFbcoCPuNh99Yk7.jpg" group-title="Filmes | Nacionais",O Silêncio das Ostras
 http://opcional.eu/movie/XaD98b/Wdj36F/386518.mp4
@@ -797,7 +848,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/386209.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/386208.mp4
 #EXTINF:-1 tvg-name="The Get Out [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/A56e359GzpasjuYRajkDBhLncEW.jpg" group-title="Filmes | Legendados",The Get Out [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/386202.mp4
-#EXTINF:-1 tvg-name="Forbidden Fruits" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AoD5aNBtGUCQzR3MQSzOu270wHU.jpg" group-title="Filmes | Lancamentos",Forbidden Fruits
+#EXTINF:-1 tvg-name="Forbidden Fruits" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AoD5aNBtGUCQzR3MQSzOu270wHU.jpg" group-title="Filmes | 2026",Forbidden Fruits
 http://opcional.eu/movie/XaD98b/Wdj36F/386192.mp4
 #EXTINF:-1 tvg-name="Forbidden Fruits" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AoD5aNBtGUCQzR3MQSzOu270wHU.jpg" group-title="Filmes | Terror",Forbidden Fruits
 http://opcional.eu/movie/XaD98b/Wdj36F/386192.mp4
@@ -807,7 +858,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/386191.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/386190.mp4
 #EXTINF:-1 tvg-name="Guardiões da Galáxia: Vol. 3 4K [DV][HDR]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4yycSPnchdNAZirGkmCYQwTd3cr.jpg" group-title="Filmes | 4K",Guardiões da Galáxia: Vol. 3 4K [DV][HDR]
 http://opcional.eu/movie/XaD98b/Wdj36F/386179.mp4
-#EXTINF:-1 tvg-name="Pau D'Arco" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iB5nwpmZC4RHXFhOJyv9iaw5Pda.jpg" group-title="Filmes | Lancamentos",Pau D'Arco
+#EXTINF:-1 tvg-name="Pau D'Arco" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iB5nwpmZC4RHXFhOJyv9iaw5Pda.jpg" group-title="Filmes | 2026",Pau D'Arco
 http://opcional.eu/movie/XaD98b/Wdj36F/386156.mp4
 #EXTINF:-1 tvg-name="Pau D'Arco" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iB5nwpmZC4RHXFhOJyv9iaw5Pda.jpg" group-title="Filmes | Nacionais",Pau D'Arco
 http://opcional.eu/movie/XaD98b/Wdj36F/386156.mp4
@@ -819,7 +870,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/386154.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/386126.mp4
 #EXTINF:-1 tvg-name="Hit Para Dois [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9UDXiDRwsKt1G9pSVeXqNdzPAVm.jpg" group-title="Filmes | Legendados",Hit Para Dois [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/386124.mp4
-#EXTINF:-1 tvg-name="Passageiro do Mal" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aSoOiatgMmXtDS3iwWD5hC2Rbyn.jpg" group-title="Filmes | Lancamentos",Passageiro do Mal
+#EXTINF:-1 tvg-name="Passageiro do Mal" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aSoOiatgMmXtDS3iwWD5hC2Rbyn.jpg" group-title="Filmes | 2026",Passageiro do Mal
 http://opcional.eu/movie/XaD98b/Wdj36F/386119.mp4
 #EXTINF:-1 tvg-name="Passageiro do Mal" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aSoOiatgMmXtDS3iwWD5hC2Rbyn.jpg" group-title="Filmes | Terror",Passageiro do Mal
 http://opcional.eu/movie/XaD98b/Wdj36F/386119.mp4
@@ -833,35 +884,35 @@ http://opcional.eu/movie/XaD98b/Wdj36F/386073.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/385851.mp4
 #EXTINF:-1 tvg-name="I Love Boosters [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4pNKIUFy7tkZiBx0rnSmG9ysRy.jpg" group-title="Filmes | Legendados",I Love Boosters [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/385850.mp4
-#EXTINF:-1 tvg-name="Hamlet" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7cBh6fWchOJY961A8F1rT98HDdA.jpg" group-title="Filmes | Lancamentos",Hamlet
+#EXTINF:-1 tvg-name="Hamlet" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7cBh6fWchOJY961A8F1rT98HDdA.jpg" group-title="Filmes | 2026",Hamlet
 http://opcional.eu/movie/XaD98b/Wdj36F/385849.mp4
 #EXTINF:-1 tvg-name="Hamlet" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7cBh6fWchOJY961A8F1rT98HDdA.jpg" group-title="Filmes | Drama",Hamlet
 http://opcional.eu/movie/XaD98b/Wdj36F/385849.mp4
 #EXTINF:-1 tvg-name="Hamlet [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7cBh6fWchOJY961A8F1rT98HDdA.jpg" group-title="Filmes | Legendados",Hamlet [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/385848.mp4
-#EXTINF:-1 tvg-name="Rejeito" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8HqU65UxAT9xUjeBxLG0EoizsHR.jpg" group-title="Filmes | Lancamentos",Rejeito
+#EXTINF:-1 tvg-name="Rejeito" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8HqU65UxAT9xUjeBxLG0EoizsHR.jpg" group-title="Filmes | 2026",Rejeito
 http://opcional.eu/movie/XaD98b/Wdj36F/385847.mp4
 #EXTINF:-1 tvg-name="Rejeito" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8HqU65UxAT9xUjeBxLG0EoizsHR.jpg" group-title="Filmes | Nacionais",Rejeito
 http://opcional.eu/movie/XaD98b/Wdj36F/385847.mp4
 #EXTINF:-1 tvg-name="Un Portero Muy Improbable [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2qIny8wROLKOEe89YHJgkMHiBxA.jpg" group-title="Filmes | Legendados",Un Portero Muy Improbable [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/385846.mp4
-#EXTINF:-1 tvg-name="Ninguém Mexe com a Vovó" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gn25s3FBQ2vpiBrK9q5xPeEaVC2.jpg" group-title="Filmes | Lancamentos",Ninguém Mexe com a Vovó
+#EXTINF:-1 tvg-name="Ninguém Mexe com a Vovó" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gn25s3FBQ2vpiBrK9q5xPeEaVC2.jpg" group-title="Filmes | 2026",Ninguém Mexe com a Vovó
 http://opcional.eu/movie/XaD98b/Wdj36F/385845.mp4
 #EXTINF:-1 tvg-name="Ninguém Mexe com a Vovó" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gn25s3FBQ2vpiBrK9q5xPeEaVC2.jpg" group-title="Filmes | Comedia",Ninguém Mexe com a Vovó
 http://opcional.eu/movie/XaD98b/Wdj36F/385845.mp4
 #EXTINF:-1 tvg-name="Ninguém Mexe com a Vovó [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gn25s3FBQ2vpiBrK9q5xPeEaVC2.jpg" group-title="Filmes | Legendados",Ninguém Mexe com a Vovó [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/385844.mp4
-#EXTINF:-1 tvg-name="Un Portero Muy Improbable" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2qIny8wROLKOEe89YHJgkMHiBxA.jpg" group-title="Filmes | Lancamentos",Un Portero Muy Improbable
+#EXTINF:-1 tvg-name="Un Portero Muy Improbable" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2qIny8wROLKOEe89YHJgkMHiBxA.jpg" group-title="Filmes | 2026",Un Portero Muy Improbable
 http://opcional.eu/movie/XaD98b/Wdj36F/385843.mp4
 #EXTINF:-1 tvg-name="Un Portero Muy Improbable" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2qIny8wROLKOEe89YHJgkMHiBxA.jpg" group-title="Filmes | Drama",Un Portero Muy Improbable
 http://opcional.eu/movie/XaD98b/Wdj36F/385843.mp4
-#EXTINF:-1 tvg-name="A Maldição do Casamento" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ftAgBfDGfzLfnuHEz8nDOup4PD3.jpg" group-title="Filmes | Lancamentos",A Maldição do Casamento
+#EXTINF:-1 tvg-name="A Maldição do Casamento" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ftAgBfDGfzLfnuHEz8nDOup4PD3.jpg" group-title="Filmes | 2026",A Maldição do Casamento
 http://opcional.eu/movie/XaD98b/Wdj36F/385842.mp4
 #EXTINF:-1 tvg-name="A Maldição do Casamento" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ftAgBfDGfzLfnuHEz8nDOup4PD3.jpg" group-title="Filmes | Terror",A Maldição do Casamento
 http://opcional.eu/movie/XaD98b/Wdj36F/385842.mp4
 #EXTINF:-1 tvg-name="A Maldição do Casamento [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ftAgBfDGfzLfnuHEz8nDOup4PD3.jpg" group-title="Filmes | Legendados",A Maldição do Casamento [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/385841.mp4
-#EXTINF:-1 tvg-name="Uma Amizade para Recordar" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tlSRvlexHMIiygEclzwWc0GIjAa.jpg" group-title="Filmes | Lancamentos",Uma Amizade para Recordar
+#EXTINF:-1 tvg-name="Uma Amizade para Recordar" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tlSRvlexHMIiygEclzwWc0GIjAa.jpg" group-title="Filmes | 2026",Uma Amizade para Recordar
 http://opcional.eu/movie/XaD98b/Wdj36F/385822.mp4
 #EXTINF:-1 tvg-name="Uma Amizade para Recordar" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tlSRvlexHMIiygEclzwWc0GIjAa.jpg" group-title="Filmes | Drama",Uma Amizade para Recordar
 http://opcional.eu/movie/XaD98b/Wdj36F/385822.mp4
@@ -869,13 +920,13 @@ http://opcional.eu/movie/XaD98b/Wdj36F/385822.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/385821.mp4
 #EXTINF:-1 tvg-name="Casamento Sangrento: A Viúva 4K [DV][HDR]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l08o8b3NAPxDzJca9ZF0fdQvbaz.jpg" group-title="Filmes | 4K",Casamento Sangrento: A Viúva 4K [DV][HDR]
 http://opcional.eu/movie/XaD98b/Wdj36F/385820.mp4
-#EXTINF:-1 tvg-name="Escalando o Everest de Chinelos" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5FsGF8LbFweTcFC9KRvjKykygm2.jpg" group-title="Filmes | Lancamentos",Escalando o Everest de Chinelos
+#EXTINF:-1 tvg-name="Escalando o Everest de Chinelos" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5FsGF8LbFweTcFC9KRvjKykygm2.jpg" group-title="Filmes | 2026",Escalando o Everest de Chinelos
 http://opcional.eu/movie/XaD98b/Wdj36F/385818.mp4
 #EXTINF:-1 tvg-name="Escalando o Everest de Chinelos" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5FsGF8LbFweTcFC9KRvjKykygm2.jpg" group-title="Filmes | Comedia",Escalando o Everest de Chinelos
 http://opcional.eu/movie/XaD98b/Wdj36F/385818.mp4
 #EXTINF:-1 tvg-name="Escalando o Everest de Chinelos [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5FsGF8LbFweTcFC9KRvjKykygm2.jpg" group-title="Filmes | Legendados",Escalando o Everest de Chinelos [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/385817.mp4
-#EXTINF:-1 tvg-name="Fogo Contra Fogo" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/44X4UuVxeTjCzKeDsDWGq9uyEHV.jpg" group-title="Filmes | Lancamentos",Fogo Contra Fogo
+#EXTINF:-1 tvg-name="Fogo Contra Fogo" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/44X4UuVxeTjCzKeDsDWGq9uyEHV.jpg" group-title="Filmes | 2026",Fogo Contra Fogo
 http://opcional.eu/movie/XaD98b/Wdj36F/385815.mp4
 #EXTINF:-1 tvg-name="Fogo Contra Fogo" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/44X4UuVxeTjCzKeDsDWGq9uyEHV.jpg" group-title="Filmes | Acao",Fogo Contra Fogo
 http://opcional.eu/movie/XaD98b/Wdj36F/385815.mp4
@@ -955,7 +1006,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/385773.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/385772.mp4
 #EXTINF:-1 tvg-name="Menino Maluquinho: O Filme" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jjfE6gZW0TfjskQXAzcsy5Qp6wd.jpg" group-title="Filmes | Nacionais",Menino Maluquinho: O Filme
 http://opcional.eu/movie/XaD98b/Wdj36F/385770.mp4
-#EXTINF:-1 tvg-name="Uma Boa Pessoa" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q1sAaqIN3PZfpeJssgAYl2UoZKZ.jpg" group-title="Filmes | Lancamentos",Uma Boa Pessoa
+#EXTINF:-1 tvg-name="Uma Boa Pessoa" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q1sAaqIN3PZfpeJssgAYl2UoZKZ.jpg" group-title="Filmes | 2026",Uma Boa Pessoa
 http://opcional.eu/movie/XaD98b/Wdj36F/385769.mp4
 #EXTINF:-1 tvg-name="Uma Boa Pessoa" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q1sAaqIN3PZfpeJssgAYl2UoZKZ.jpg" group-title="Filmes | Drama",Uma Boa Pessoa
 http://opcional.eu/movie/XaD98b/Wdj36F/385769.mp4
@@ -963,11 +1014,11 @@ http://opcional.eu/movie/XaD98b/Wdj36F/385769.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/385768.mp4
 #EXTINF:-1 tvg-name="Casamento Sangrento: A Viúva [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l08o8b3NAPxDzJca9ZF0fdQvbaz.jpg" group-title="Filmes | Legendados",Casamento Sangrento: A Viúva [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/385744.mp4
-#EXTINF:-1 tvg-name="Casamento Sangrento: A Viúva" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l08o8b3NAPxDzJca9ZF0fdQvbaz.jpg" group-title="Filmes | Lancamentos",Casamento Sangrento: A Viúva
+#EXTINF:-1 tvg-name="Casamento Sangrento: A Viúva" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l08o8b3NAPxDzJca9ZF0fdQvbaz.jpg" group-title="Filmes | 2026",Casamento Sangrento: A Viúva
 http://opcional.eu/movie/XaD98b/Wdj36F/385743.mp4
 #EXTINF:-1 tvg-name="Casamento Sangrento: A Viúva" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l08o8b3NAPxDzJca9ZF0fdQvbaz.jpg" group-title="Filmes | Suspense",Casamento Sangrento: A Viúva
 http://opcional.eu/movie/XaD98b/Wdj36F/385743.mp4
-#EXTINF:-1 tvg-name="Na Zona Cinzenta" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/x8lAJde9fcXBFv5M2cOEv4YpIs5.jpg" group-title="Filmes | Lancamentos",Na Zona Cinzenta
+#EXTINF:-1 tvg-name="Na Zona Cinzenta" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/x8lAJde9fcXBFv5M2cOEv4YpIs5.jpg" group-title="Filmes | 2026",Na Zona Cinzenta
 http://opcional.eu/movie/XaD98b/Wdj36F/385742.mp4
 #EXTINF:-1 tvg-name="Na Zona Cinzenta" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/x8lAJde9fcXBFv5M2cOEv4YpIs5.jpg" group-title="Filmes | Acao",Na Zona Cinzenta
 http://opcional.eu/movie/XaD98b/Wdj36F/385742.mp4
@@ -975,7 +1026,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/385742.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/385741.mp4
 #EXTINF:-1 tvg-name="Enola Holmes 3 4K [DV][HDR]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dxqsd2iYZGzZafGxFWbHaDFACMp.jpg" group-title="Filmes | 4K",Enola Holmes 3 4K [DV][HDR]
 http://opcional.eu/movie/XaD98b/Wdj36F/385740.mp4
-#EXTINF:-1 tvg-name="Ballistic" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mTcXNQHnabavseapSfcAKhTnC3V.jpg" group-title="Filmes | Lancamentos",Ballistic
+#EXTINF:-1 tvg-name="Ballistic" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mTcXNQHnabavseapSfcAKhTnC3V.jpg" group-title="Filmes | 2026",Ballistic
 http://opcional.eu/movie/XaD98b/Wdj36F/385739.mp4
 #EXTINF:-1 tvg-name="Ballistic" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mTcXNQHnabavseapSfcAKhTnC3V.jpg" group-title="Filmes | Suspense",Ballistic
 http://opcional.eu/movie/XaD98b/Wdj36F/385739.mp4
@@ -991,23 +1042,23 @@ http://opcional.eu/movie/XaD98b/Wdj36F/385713.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/385707.mp4
 #EXTINF:-1 tvg-name="Clika [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/82Vh8PSzWtBi0CLWrnJdRhGYxEr.jpg" group-title="Filmes | Legendados",Clika [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/385706.mp4
-#EXTINF:-1 tvg-name="Clika" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/82Vh8PSzWtBi0CLWrnJdRhGYxEr.jpg" group-title="Filmes | Lancamentos",Clika
+#EXTINF:-1 tvg-name="Clika" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/82Vh8PSzWtBi0CLWrnJdRhGYxEr.jpg" group-title="Filmes | 2026",Clika
 http://opcional.eu/movie/XaD98b/Wdj36F/385704.mp4
 #EXTINF:-1 tvg-name="Clika" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/82Vh8PSzWtBi0CLWrnJdRhGYxEr.jpg" group-title="Filmes | Drama",Clika
 http://opcional.eu/movie/XaD98b/Wdj36F/385704.mp4
-#EXTINF:-1 tvg-name="Enola Holmes 3" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dxqsd2iYZGzZafGxFWbHaDFACMp.jpg" group-title="Filmes | Lancamentos",Enola Holmes 3
+#EXTINF:-1 tvg-name="Enola Holmes 3" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dxqsd2iYZGzZafGxFWbHaDFACMp.jpg" group-title="Filmes | 2026",Enola Holmes 3
 http://opcional.eu/movie/XaD98b/Wdj36F/385687.mp4
 #EXTINF:-1 tvg-name="Enola Holmes 3" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dxqsd2iYZGzZafGxFWbHaDFACMp.jpg" group-title="Filmes | Acao",Enola Holmes 3
 http://opcional.eu/movie/XaD98b/Wdj36F/385687.mp4
 #EXTINF:-1 tvg-name="Enola Holmes 3 [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dxqsd2iYZGzZafGxFWbHaDFACMp.jpg" group-title="Filmes | Legendados",Enola Holmes 3 [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/385686.mp4
-#EXTINF:-1 tvg-name="William Tell" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8SdaetXSTPyQVDb5pTEPRLBSx15.jpg" group-title="Filmes | Lancamentos",William Tell
+#EXTINF:-1 tvg-name="William Tell" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8SdaetXSTPyQVDb5pTEPRLBSx15.jpg" group-title="Filmes | 2026",William Tell
 http://opcional.eu/movie/XaD98b/Wdj36F/385675.mp4
 #EXTINF:-1 tvg-name="William Tell" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8SdaetXSTPyQVDb5pTEPRLBSx15.jpg" group-title="Filmes | Acao",William Tell
 http://opcional.eu/movie/XaD98b/Wdj36F/385675.mp4
 #EXTINF:-1 tvg-name="William Tell [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8SdaetXSTPyQVDb5pTEPRLBSx15.jpg" group-title="Filmes | Legendados",William Tell [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/385674.mp4
-#EXTINF:-1 tvg-name="Drag Queens Contra Zumbis" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/roa7lJAj0m7XQEc9lY5zeYXggsu.jpg" group-title="Filmes | Lancamentos",Drag Queens Contra Zumbis
+#EXTINF:-1 tvg-name="Drag Queens Contra Zumbis" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/roa7lJAj0m7XQEc9lY5zeYXggsu.jpg" group-title="Filmes | 2026",Drag Queens Contra Zumbis
 http://opcional.eu/movie/XaD98b/Wdj36F/385673.mp4
 #EXTINF:-1 tvg-name="Drag Queens Contra Zumbis" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/roa7lJAj0m7XQEc9lY5zeYXggsu.jpg" group-title="Filmes | Terror",Drag Queens Contra Zumbis
 http://opcional.eu/movie/XaD98b/Wdj36F/385673.mp4
@@ -1015,7 +1066,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/385673.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/385672.mp4
 #EXTINF:-1 tvg-name="Bang My Box: The Robin Byrd Story [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gRxxZtu7QCzVJXUKNyocugeMYyp.jpg" group-title="Filmes | Legendados",Bang My Box: The Robin Byrd Story [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/385671.mp4
-#EXTINF:-1 tvg-name="Utopia Muda" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8T17fu0qEeO7O9OXrDTYOBzrzaL.jpg" group-title="Filmes | Lancamentos",Utopia Muda
+#EXTINF:-1 tvg-name="Utopia Muda" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8T17fu0qEeO7O9OXrDTYOBzrzaL.jpg" group-title="Filmes | 2026",Utopia Muda
 http://opcional.eu/movie/XaD98b/Wdj36F/385667.mp4
 #EXTINF:-1 tvg-name="Utopia Muda" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8T17fu0qEeO7O9OXrDTYOBzrzaL.jpg" group-title="Filmes | Nacionais",Utopia Muda
 http://opcional.eu/movie/XaD98b/Wdj36F/385667.mp4
@@ -1037,13 +1088,13 @@ http://opcional.eu/movie/XaD98b/Wdj36F/385527.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/385526.mp4
 #EXTINF:-1 tvg-name="Mestres do Universo (2026) [Cinema]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uPuVEyoGrtoU9O2sLDhwtKPR78Z.jpg" group-title="Filmes | Cinema",Mestres do Universo (2026) [Cinema]
 http://opcional.eu/movie/XaD98b/Wdj36F/385525.mp4
-#EXTINF:-1 tvg-name="Vjeran Tomic: O Homem-Aranha de Paris" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lEiJMpKPTlxQga4AiZm0LGg10nF.jpg" group-title="Filmes | Lancamentos",Vjeran Tomic: O Homem-Aranha de Paris
+#EXTINF:-1 tvg-name="Vjeran Tomic: O Homem-Aranha de Paris" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lEiJMpKPTlxQga4AiZm0LGg10nF.jpg" group-title="Filmes | 2026",Vjeran Tomic: O Homem-Aranha de Paris
 http://opcional.eu/movie/XaD98b/Wdj36F/385514.mp4
 #EXTINF:-1 tvg-name="Vjeran Tomic: O Homem-Aranha de Paris" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lEiJMpKPTlxQga4AiZm0LGg10nF.jpg" group-title="Documentarios",Vjeran Tomic: O Homem-Aranha de Paris
 http://opcional.eu/movie/XaD98b/Wdj36F/385514.mp4
 #EXTINF:-1 tvg-name="Vjeran Tomic: O Homem-Aranha de Paris [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lEiJMpKPTlxQga4AiZm0LGg10nF.jpg" group-title="Filmes | Legendados",Vjeran Tomic: O Homem-Aranha de Paris [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/385513.mp4
-#EXTINF:-1 tvg-name="Obsessão" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yhtt7IdzjJ6Vwh1AcG54QFYPtwf.jpg" group-title="Filmes | Lancamentos",Obsessão
+#EXTINF:-1 tvg-name="Obsessão" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yhtt7IdzjJ6Vwh1AcG54QFYPtwf.jpg" group-title="Filmes | 2026",Obsessão
 http://opcional.eu/movie/XaD98b/Wdj36F/385512.mp4
 #EXTINF:-1 tvg-name="Obsessão" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yhtt7IdzjJ6Vwh1AcG54QFYPtwf.jpg" group-title="Filmes | Terror",Obsessão
 http://opcional.eu/movie/XaD98b/Wdj36F/385512.mp4
@@ -1151,7 +1202,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/384999.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/384747.mp4
 #EXTINF:-1 tvg-name="A Gravata Amarela [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tkCQjcvLKG5HhvVyqkNriifLgLW.jpg" group-title="Filmes | Legendados",A Gravata Amarela [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/384741.mp4
-#EXTINF:-1 tvg-name="Off the Grid" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mMUVnkcx2VawTBJYnnnRN8fxJpb.jpg" group-title="Filmes | Lancamentos",Off the Grid
+#EXTINF:-1 tvg-name="Off the Grid" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mMUVnkcx2VawTBJYnnnRN8fxJpb.jpg" group-title="Filmes | 2026",Off the Grid
 http://opcional.eu/movie/XaD98b/Wdj36F/384740.mp4
 #EXTINF:-1 tvg-name="Off the Grid" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mMUVnkcx2VawTBJYnnnRN8fxJpb.jpg" group-title="Filmes | Acao",Off the Grid
 http://opcional.eu/movie/XaD98b/Wdj36F/384740.mp4
@@ -1167,7 +1218,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/384734.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/384731.mp4
 #EXTINF:-1 tvg-name="Meu Irmão é um Problema 4K [DV][HDR]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ghPZXHqe3CamVjoTUUuGvE0zrRV.jpg" group-title="Filmes | 4K",Meu Irmão é um Problema 4K [DV][HDR]
 http://opcional.eu/movie/XaD98b/Wdj36F/384729.mp4
-#EXTINF:-1 tvg-name="Dhurandhar: A Vingança" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/75u9zAPjWQ8zKMJOzWsATaUdM7x.jpg" group-title="Filmes | Lancamentos",Dhurandhar: A Vingança
+#EXTINF:-1 tvg-name="Dhurandhar: A Vingança" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/75u9zAPjWQ8zKMJOzWsATaUdM7x.jpg" group-title="Filmes | 2026",Dhurandhar: A Vingança
 http://opcional.eu/movie/XaD98b/Wdj36F/384728.mp4
 #EXTINF:-1 tvg-name="Dhurandhar: A Vingança" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/75u9zAPjWQ8zKMJOzWsATaUdM7x.jpg" group-title="Filmes | Acao",Dhurandhar: A Vingança
 http://opcional.eu/movie/XaD98b/Wdj36F/384728.mp4
@@ -1177,7 +1228,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/384727.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/384726.mp4
 #EXTINF:-1 tvg-name="Citizen Vigilante [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6LmJD3Wohe0g4U62wgi7RyJqfE4.jpg" group-title="Filmes | Legendados",Citizen Vigilante [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/384724.mp4
-#EXTINF:-1 tvg-name="Expresso Galático Metrô Via-Lácteo: O Filme" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p2wClSPUcs0NidsNBueaTBmGkJd.jpg" group-title="Filmes | Lancamentos",Expresso Galático Metrô Via-Lácteo: O Filme
+#EXTINF:-1 tvg-name="Expresso Galático Metrô Via-Lácteo: O Filme" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p2wClSPUcs0NidsNBueaTBmGkJd.jpg" group-title="Filmes | 2026",Expresso Galático Metrô Via-Lácteo: O Filme
 http://opcional.eu/movie/XaD98b/Wdj36F/384723.mp4
 #EXTINF:-1 tvg-name="Expresso Galático Metrô Via-Lácteo: O Filme" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p2wClSPUcs0NidsNBueaTBmGkJd.jpg" group-title="Filmes | Animacao",Expresso Galático Metrô Via-Lácteo: O Filme
 http://opcional.eu/movie/XaD98b/Wdj36F/384723.mp4
@@ -1337,19 +1388,19 @@ http://opcional.eu/movie/XaD98b/Wdj36F/384645.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/384644.mp4
 #EXTINF:-1 tvg-name="A Vida à Parte [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3Ll7ODwVvNSusauWb4ysI6r3hcR.jpg" group-title="Filmes | Legendados",A Vida à Parte [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/384625.mp4
-#EXTINF:-1 tvg-name="Vares X" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9mjcOc84MApgwrSuM4wDo7fIpYi.jpg" group-title="Filmes | Lancamentos",Vares X
+#EXTINF:-1 tvg-name="Vares X" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9mjcOc84MApgwrSuM4wDo7fIpYi.jpg" group-title="Filmes | 2026",Vares X
 http://opcional.eu/movie/XaD98b/Wdj36F/384557.mp4
 #EXTINF:-1 tvg-name="Vares X" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9mjcOc84MApgwrSuM4wDo7fIpYi.jpg" group-title="Filmes | Crime",Vares X
 http://opcional.eu/movie/XaD98b/Wdj36F/384557.mp4
 #EXTINF:-1 tvg-name="Vares X [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9mjcOc84MApgwrSuM4wDo7fIpYi.jpg" group-title="Filmes | Legendados",Vares X [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/384556.mp4
-#EXTINF:-1 tvg-name="Tomando Rumo" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vFeNDnqH6X10MewHWQ5EnlHHRSF.jpg" group-title="Filmes | Lancamentos",Tomando Rumo
+#EXTINF:-1 tvg-name="Tomando Rumo" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vFeNDnqH6X10MewHWQ5EnlHHRSF.jpg" group-title="Filmes | 2026",Tomando Rumo
 http://opcional.eu/movie/XaD98b/Wdj36F/384555.mp4
 #EXTINF:-1 tvg-name="Tomando Rumo" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vFeNDnqH6X10MewHWQ5EnlHHRSF.jpg" group-title="Filmes | Comedia",Tomando Rumo
 http://opcional.eu/movie/XaD98b/Wdj36F/384555.mp4
 #EXTINF:-1 tvg-name="Tomando Rumo [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vFeNDnqH6X10MewHWQ5EnlHHRSF.jpg" group-title="Filmes | Legendados",Tomando Rumo [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/384554.mp4
-#EXTINF:-1 tvg-name="Os Heróis de Halyard" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9ucwr6G90gLA08wIBbV8mY07E6h.jpg" group-title="Filmes | Lancamentos",Os Heróis de Halyard
+#EXTINF:-1 tvg-name="Os Heróis de Halyard" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9ucwr6G90gLA08wIBbV8mY07E6h.jpg" group-title="Filmes | 2026",Os Heróis de Halyard
 http://opcional.eu/movie/XaD98b/Wdj36F/384553.mp4
 #EXTINF:-1 tvg-name="Os Heróis de Halyard" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9ucwr6G90gLA08wIBbV8mY07E6h.jpg" group-title="Filmes | Guerra",Os Heróis de Halyard
 http://opcional.eu/movie/XaD98b/Wdj36F/384553.mp4
@@ -1357,13 +1408,13 @@ http://opcional.eu/movie/XaD98b/Wdj36F/384553.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/384552.mp4
 #EXTINF:-1 tvg-name="Off the Air [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tXXAyVsp7yrtah5A6UyCO7JTD8Y.jpg" group-title="Filmes | Legendados",Off the Air [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/384551.mp4
-#EXTINF:-1 tvg-name="Mutt" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oCJIH0PgzRUnxLrTW7QhsYk2gxN.jpg" group-title="Filmes | Lancamentos",Mutt
+#EXTINF:-1 tvg-name="Mutt" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oCJIH0PgzRUnxLrTW7QhsYk2gxN.jpg" group-title="Filmes | 2026",Mutt
 http://opcional.eu/movie/XaD98b/Wdj36F/384550.mp4
 #EXTINF:-1 tvg-name="Mutt" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oCJIH0PgzRUnxLrTW7QhsYk2gxN.jpg" group-title="Filmes | Drama",Mutt
 http://opcional.eu/movie/XaD98b/Wdj36F/384550.mp4
 #EXTINF:-1 tvg-name="Mutt [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oCJIH0PgzRUnxLrTW7QhsYk2gxN.jpg" group-title="Filmes | Legendados",Mutt [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/384549.mp4
-#EXTINF:-1 tvg-name="Little Brother" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AvvGLXrmby04BXQKjDRhj9FRQL1.jpg" group-title="Filmes | Lancamentos",Little Brother
+#EXTINF:-1 tvg-name="Little Brother" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AvvGLXrmby04BXQKjDRhj9FRQL1.jpg" group-title="Filmes | 2026",Little Brother
 http://opcional.eu/movie/XaD98b/Wdj36F/384548.mp4
 #EXTINF:-1 tvg-name="Little Brother" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AvvGLXrmby04BXQKjDRhj9FRQL1.jpg" group-title="Filmes | Comedia",Little Brother
 http://opcional.eu/movie/XaD98b/Wdj36F/384548.mp4
@@ -1373,29 +1424,29 @@ http://opcional.eu/movie/XaD98b/Wdj36F/384547.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/384545.mp4
 #EXTINF:-1 tvg-name="As Ovelhas Detetives 4K" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/crW4rarCRUVRSRFy3Bufw8Mwf8l.jpg" group-title="Filmes | 4K",As Ovelhas Detetives 4K
 http://opcional.eu/movie/XaD98b/Wdj36F/384502.mp4
-#EXTINF:-1 tvg-name="O Velho Fusca" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gWZqofCe5IQXkYFENg6y5Z6N2LK.jpg" group-title="Filmes | Lancamentos",O Velho Fusca
+#EXTINF:-1 tvg-name="O Velho Fusca" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gWZqofCe5IQXkYFENg6y5Z6N2LK.jpg" group-title="Filmes | 2026",O Velho Fusca
 http://opcional.eu/movie/XaD98b/Wdj36F/384501.mp4
 #EXTINF:-1 tvg-name="O Velho Fusca" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gWZqofCe5IQXkYFENg6y5Z6N2LK.jpg" group-title="Filmes | Nacionais",O Velho Fusca
 http://opcional.eu/movie/XaD98b/Wdj36F/384501.mp4
 #EXTINF:-1 tvg-name="Sob o Código da Honra [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/d8zQ1EYvblWLWj0dtcMhBSdvsdt.jpg" group-title="Filmes | Legendados",Sob o Código da Honra [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/384491.mp4
-#EXTINF:-1 tvg-name="Sob o Código da Honra" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/d8zQ1EYvblWLWj0dtcMhBSdvsdt.jpg" group-title="Filmes | Lancamentos",Sob o Código da Honra
+#EXTINF:-1 tvg-name="Sob o Código da Honra" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/d8zQ1EYvblWLWj0dtcMhBSdvsdt.jpg" group-title="Filmes | 2026",Sob o Código da Honra
 http://opcional.eu/movie/XaD98b/Wdj36F/384490.mp4
 #EXTINF:-1 tvg-name="Sob o Código da Honra" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/d8zQ1EYvblWLWj0dtcMhBSdvsdt.jpg" group-title="Filmes | Acao",Sob o Código da Honra
 http://opcional.eu/movie/XaD98b/Wdj36F/384490.mp4
-#EXTINF:-1 tvg-name="Down: O Elevador da Morte" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8RvUpN2vXdBil5rJd6QHatYi1Ph.jpg" group-title="Filmes | Lancamentos",Down: O Elevador da Morte
+#EXTINF:-1 tvg-name="Down: O Elevador da Morte" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8RvUpN2vXdBil5rJd6QHatYi1Ph.jpg" group-title="Filmes | 2026",Down: O Elevador da Morte
 http://opcional.eu/movie/XaD98b/Wdj36F/384485.mp4
 #EXTINF:-1 tvg-name="Down: O Elevador da Morte" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8RvUpN2vXdBil5rJd6QHatYi1Ph.jpg" group-title="Filmes | Drama",Down: O Elevador da Morte
 http://opcional.eu/movie/XaD98b/Wdj36F/384485.mp4
 #EXTINF:-1 tvg-name="Down: O Elevador da Morte [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8RvUpN2vXdBil5rJd6QHatYi1Ph.jpg" group-title="Filmes | Legendados",Down: O Elevador da Morte [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/384484.mp4
-#EXTINF:-1 tvg-name="Era Uma Vez Minha Mãe" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ksxkVzthGHLLYKFhBXinL9kGKGD.jpg" group-title="Filmes | Lancamentos",Era Uma Vez Minha Mãe
+#EXTINF:-1 tvg-name="Era Uma Vez Minha Mãe" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ksxkVzthGHLLYKFhBXinL9kGKGD.jpg" group-title="Filmes | 2026",Era Uma Vez Minha Mãe
 http://opcional.eu/movie/XaD98b/Wdj36F/384479.mp4
 #EXTINF:-1 tvg-name="Era Uma Vez Minha Mãe" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ksxkVzthGHLLYKFhBXinL9kGKGD.jpg" group-title="Filmes | Drama",Era Uma Vez Minha Mãe
 http://opcional.eu/movie/XaD98b/Wdj36F/384479.mp4
 #EXTINF:-1 tvg-name="Era Uma Vez Minha Mãe [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ksxkVzthGHLLYKFhBXinL9kGKGD.jpg" group-title="Filmes | Legendados",Era Uma Vez Minha Mãe [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/384478.mp4
-#EXTINF:-1 tvg-name="Dolly: A Boneca Maldita" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6gmcBbXCSBgLSv2we30KxAS8uJC.jpg" group-title="Filmes | Lancamentos",Dolly: A Boneca Maldita
+#EXTINF:-1 tvg-name="Dolly: A Boneca Maldita" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6gmcBbXCSBgLSv2we30KxAS8uJC.jpg" group-title="Filmes | 2026",Dolly: A Boneca Maldita
 http://opcional.eu/movie/XaD98b/Wdj36F/384477.mp4
 #EXTINF:-1 tvg-name="Dolly: A Boneca Maldita" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6gmcBbXCSBgLSv2we30KxAS8uJC.jpg" group-title="Filmes | Terror",Dolly: A Boneca Maldita
 http://opcional.eu/movie/XaD98b/Wdj36F/384477.mp4
@@ -1415,7 +1466,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/384464.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/384460.mp4
 #EXTINF:-1 tvg-name="Blue Heron [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4hfMbVbYc2gsMnSE1K8Oc9LQH4j.jpg" group-title="Filmes | Legendados",Blue Heron [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/384456.mp4
-#EXTINF:-1 tvg-name="As Ovelhas Detetives" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/crW4rarCRUVRSRFy3Bufw8Mwf8l.jpg" group-title="Filmes | Lancamentos",As Ovelhas Detetives
+#EXTINF:-1 tvg-name="As Ovelhas Detetives" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/crW4rarCRUVRSRFy3Bufw8Mwf8l.jpg" group-title="Filmes | 2026",As Ovelhas Detetives
 http://opcional.eu/movie/XaD98b/Wdj36F/384437.mp4
 #EXTINF:-1 tvg-name="As Ovelhas Detetives" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/crW4rarCRUVRSRFy3Bufw8Mwf8l.jpg" group-title="Filmes | Comedia",As Ovelhas Detetives
 http://opcional.eu/movie/XaD98b/Wdj36F/384437.mp4
@@ -1423,11 +1474,11 @@ http://opcional.eu/movie/XaD98b/Wdj36F/384437.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/384436.mp4
 #EXTINF:-1 tvg-name="Não Tem Volta 4K [HDR]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8g1or9dR9KYRJy0lFXQpZ0kAqtC.jpg" group-title="Filmes | 4K",Não Tem Volta 4K [HDR]
 http://opcional.eu/movie/XaD98b/Wdj36F/384430.mp4
-#EXTINF:-1 tvg-name="Ruas da Glória" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8TuRyX64xqLsYjz1xIyWnyevQkg.jpg" group-title="Filmes | Lancamentos",Ruas da Glória
+#EXTINF:-1 tvg-name="Ruas da Glória" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8TuRyX64xqLsYjz1xIyWnyevQkg.jpg" group-title="Filmes | 2026",Ruas da Glória
 http://opcional.eu/movie/XaD98b/Wdj36F/384378.mp4
 #EXTINF:-1 tvg-name="Ruas da Glória" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8TuRyX64xqLsYjz1xIyWnyevQkg.jpg" group-title="Filmes | Nacionais",Ruas da Glória
 http://opcional.eu/movie/XaD98b/Wdj36F/384378.mp4
-#EXTINF:-1 tvg-name="Só Você" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kWqjQusXc0BKH8Yd55aG0Zytpdw.jpg" group-title="Filmes | Lancamentos",Só Você
+#EXTINF:-1 tvg-name="Só Você" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kWqjQusXc0BKH8Yd55aG0Zytpdw.jpg" group-title="Filmes | 2026",Só Você
 http://opcional.eu/movie/XaD98b/Wdj36F/384377.mp4
 #EXTINF:-1 tvg-name="Só Você" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kWqjQusXc0BKH8Yd55aG0Zytpdw.jpg" group-title="Filmes | Romance",Só Você
 http://opcional.eu/movie/XaD98b/Wdj36F/384377.mp4
@@ -1435,17 +1486,17 @@ http://opcional.eu/movie/XaD98b/Wdj36F/384377.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/384376.mp4
 #EXTINF:-1 tvg-name="Replicator [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aesiTVLEkQybmnoR76rEroM1XYL.jpg" group-title="Filmes | Legendados",Replicator [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/384356.mp4
-#EXTINF:-1 tvg-name="Memórias de um Esclerosado" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vUnnVjjfTe7fjGjalzMUwoMWFJw.jpg" group-title="Filmes | Lancamentos",Memórias de um Esclerosado
+#EXTINF:-1 tvg-name="Memórias de um Esclerosado" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vUnnVjjfTe7fjGjalzMUwoMWFJw.jpg" group-title="Filmes | 2026",Memórias de um Esclerosado
 http://opcional.eu/movie/XaD98b/Wdj36F/384354.mp4
 #EXTINF:-1 tvg-name="Memórias de um Esclerosado" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vUnnVjjfTe7fjGjalzMUwoMWFJw.jpg" group-title="Filmes | Nacionais",Memórias de um Esclerosado
 http://opcional.eu/movie/XaD98b/Wdj36F/384354.mp4
 #EXTINF:-1 tvg-name="O Sniper de DC: Um Caso de Violência Doméstica [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ji6ovScdScyMuE8XXqQxyjMfsSL.jpg" group-title="Filmes | Legendados",O Sniper de DC: Um Caso de Violência Doméstica [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/384350.mp4
-#EXTINF:-1 tvg-name="O Sniper de DC: Um Caso de Violência Doméstica" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ji6ovScdScyMuE8XXqQxyjMfsSL.jpg" group-title="Filmes | Lancamentos",O Sniper de DC: Um Caso de Violência Doméstica
+#EXTINF:-1 tvg-name="O Sniper de DC: Um Caso de Violência Doméstica" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ji6ovScdScyMuE8XXqQxyjMfsSL.jpg" group-title="Filmes | 2026",O Sniper de DC: Um Caso de Violência Doméstica
 http://opcional.eu/movie/XaD98b/Wdj36F/384349.mp4
 #EXTINF:-1 tvg-name="O Sniper de DC: Um Caso de Violência Doméstica" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ji6ovScdScyMuE8XXqQxyjMfsSL.jpg" group-title="Documentarios",O Sniper de DC: Um Caso de Violência Doméstica
 http://opcional.eu/movie/XaD98b/Wdj36F/384349.mp4
-#EXTINF:-1 tvg-name="O Passado Nunca Morre" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/beH25Zp1QucmYcajcVdOiSXa2V5.jpg" group-title="Filmes | Lancamentos",O Passado Nunca Morre
+#EXTINF:-1 tvg-name="O Passado Nunca Morre" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/beH25Zp1QucmYcajcVdOiSXa2V5.jpg" group-title="Filmes | 2026",O Passado Nunca Morre
 http://opcional.eu/movie/XaD98b/Wdj36F/384344.mp4
 #EXTINF:-1 tvg-name="O Passado Nunca Morre" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/beH25Zp1QucmYcajcVdOiSXa2V5.jpg" group-title="Filmes | Drama",O Passado Nunca Morre
 http://opcional.eu/movie/XaD98b/Wdj36F/384344.mp4
@@ -1597,7 +1648,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/384188.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/384187.mp4
 #EXTINF:-1 tvg-name="A Saga Viking [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5Mnb3DcAdZZKI4gYnskmP8RFsxr.jpg" group-title="Filmes | Legendados",A Saga Viking [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/384186.mp4
-#EXTINF:-1 tvg-name="Rally Caps" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kN6Ba0fGEozli8M858X4RmWqbUt.jpg" group-title="Filmes | Lancamentos",Rally Caps
+#EXTINF:-1 tvg-name="Rally Caps" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kN6Ba0fGEozli8M858X4RmWqbUt.jpg" group-title="Filmes | 2026",Rally Caps
 http://opcional.eu/movie/XaD98b/Wdj36F/384178.mp4
 #EXTINF:-1 tvg-name="Rally Caps" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kN6Ba0fGEozli8M858X4RmWqbUt.jpg" group-title="Filmes | Drama",Rally Caps
 http://opcional.eu/movie/XaD98b/Wdj36F/384178.mp4
@@ -1607,11 +1658,11 @@ http://opcional.eu/movie/XaD98b/Wdj36F/384177.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/384176.mp4
 #EXTINF:-1 tvg-name="Árva [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cfDIfmcIwBJddo5p3l3Q2CA9o5w.jpg" group-title="Filmes | Legendados",Árva [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/384175.mp4
-#EXTINF:-1 tvg-name="O Cravista" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/e58rW8tLiLaZs692Qp6YrzLIXat.jpg" group-title="Filmes | Lancamentos",O Cravista
+#EXTINF:-1 tvg-name="O Cravista" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/e58rW8tLiLaZs692Qp6YrzLIXat.jpg" group-title="Filmes | 2026",O Cravista
 http://opcional.eu/movie/XaD98b/Wdj36F/384164.mp4
 #EXTINF:-1 tvg-name="O Cravista" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/e58rW8tLiLaZs692Qp6YrzLIXat.jpg" group-title="Filmes | Nacionais",O Cravista
 http://opcional.eu/movie/XaD98b/Wdj36F/384164.mp4
-#EXTINF:-1 tvg-name="Reféns na Noite" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/atvedvTQ0vjxW2bp90IZxSD0d0Y.jpg" group-title="Filmes | Lancamentos",Reféns na Noite
+#EXTINF:-1 tvg-name="Reféns na Noite" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/atvedvTQ0vjxW2bp90IZxSD0d0Y.jpg" group-title="Filmes | 2026",Reféns na Noite
 http://opcional.eu/movie/XaD98b/Wdj36F/384147.mp4
 #EXTINF:-1 tvg-name="Reféns na Noite" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/atvedvTQ0vjxW2bp90IZxSD0d0Y.jpg" group-title="Filmes | Suspense",Reféns na Noite
 http://opcional.eu/movie/XaD98b/Wdj36F/384147.mp4
@@ -1621,13 +1672,13 @@ http://opcional.eu/movie/XaD98b/Wdj36F/384145.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/384135.mp4
 #EXTINF:-1 tvg-name="Dziewczyna influencera [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4Ox3UJE5ziXZvKHDWknzufTKdgH.jpg" group-title="Filmes | Legendados",Dziewczyna influencera [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/384131.mp4
-#EXTINF:-1 tvg-name="Dziewczyna influencera" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4Ox3UJE5ziXZvKHDWknzufTKdgH.jpg" group-title="Filmes | Lancamentos",Dziewczyna influencera
+#EXTINF:-1 tvg-name="Dziewczyna influencera" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4Ox3UJE5ziXZvKHDWknzufTKdgH.jpg" group-title="Filmes | 2026",Dziewczyna influencera
 http://opcional.eu/movie/XaD98b/Wdj36F/384130.mp4
 #EXTINF:-1 tvg-name="Dziewczyna influencera" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4Ox3UJE5ziXZvKHDWknzufTKdgH.jpg" group-title="Filmes | Drama",Dziewczyna influencera
 http://opcional.eu/movie/XaD98b/Wdj36F/384130.mp4
 #EXTINF:-1 tvg-name="Dieu est timide [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9TcNiAZoVHVtvUhlAHJ1kObsqaB.jpg" group-title="Filmes | Legendados",Dieu est timide [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/384121.mp4
-#EXTINF:-1 tvg-name="Um Dia de Cada Vez" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uWdLlDO50Den8pxTywDsXsRxOKb.jpg" group-title="Filmes | Lancamentos",Um Dia de Cada Vez
+#EXTINF:-1 tvg-name="Um Dia de Cada Vez" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uWdLlDO50Den8pxTywDsXsRxOKb.jpg" group-title="Filmes | 2026",Um Dia de Cada Vez
 http://opcional.eu/movie/XaD98b/Wdj36F/384100.mp4
 #EXTINF:-1 tvg-name="Um Dia de Cada Vez" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uWdLlDO50Den8pxTywDsXsRxOKb.jpg" group-title="Filmes | Drama",Um Dia de Cada Vez
 http://opcional.eu/movie/XaD98b/Wdj36F/384100.mp4
@@ -1635,11 +1686,11 @@ http://opcional.eu/movie/XaD98b/Wdj36F/384100.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/384096.mp4
 #EXTINF:-1 tvg-name="Maridos em Ação 4K [DV][HDR]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mring2SRouYXnlLLRLbXb1tlmM3.jpg" group-title="Filmes | 4K",Maridos em Ação 4K [DV][HDR]
 http://opcional.eu/movie/XaD98b/Wdj36F/384051.mp4
-#EXTINF:-1 tvg-name="Perigo nas Alturas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uMqEqRKrujrFMlMNIW8iFKQ4SKx.jpg" group-title="Filmes | Lancamentos",Perigo nas Alturas
+#EXTINF:-1 tvg-name="Perigo nas Alturas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uMqEqRKrujrFMlMNIW8iFKQ4SKx.jpg" group-title="Filmes | 2026",Perigo nas Alturas
 http://opcional.eu/movie/XaD98b/Wdj36F/384049.mp4
 #EXTINF:-1 tvg-name="Perigo nas Alturas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uMqEqRKrujrFMlMNIW8iFKQ4SKx.jpg" group-title="Filmes | Acao",Perigo nas Alturas
 http://opcional.eu/movie/XaD98b/Wdj36F/384049.mp4
-#EXTINF:-1 tvg-name="Hitpig!" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tCIzCqlA95TNFLxWbMy06SuDBHR.jpg" group-title="Filmes | Lancamentos",Hitpig!
+#EXTINF:-1 tvg-name="Hitpig!" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tCIzCqlA95TNFLxWbMy06SuDBHR.jpg" group-title="Filmes | 2026",Hitpig!
 http://opcional.eu/movie/XaD98b/Wdj36F/384048.mp4
 #EXTINF:-1 tvg-name="Hitpig!" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tCIzCqlA95TNFLxWbMy06SuDBHR.jpg" group-title="Filmes | Animacao",Hitpig!
 http://opcional.eu/movie/XaD98b/Wdj36F/384048.mp4
@@ -1649,19 +1700,19 @@ http://opcional.eu/movie/XaD98b/Wdj36F/384047.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/384035.mp4
 #EXTINF:-1 tvg-name="Morte na Fronteira [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w9968cIVdTwrlHMl3eGJo1zhAnQ.jpg" group-title="Filmes | Legendados",Morte na Fronteira [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/383958.mp4
-#EXTINF:-1 tvg-name="Morte na Fronteira" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w9968cIVdTwrlHMl3eGJo1zhAnQ.jpg" group-title="Filmes | Lancamentos",Morte na Fronteira
+#EXTINF:-1 tvg-name="Morte na Fronteira" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w9968cIVdTwrlHMl3eGJo1zhAnQ.jpg" group-title="Filmes | 2026",Morte na Fronteira
 http://opcional.eu/movie/XaD98b/Wdj36F/383957.mp4
 #EXTINF:-1 tvg-name="Morte na Fronteira" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w9968cIVdTwrlHMl3eGJo1zhAnQ.jpg" group-title="Filmes | Crime",Morte na Fronteira
 http://opcional.eu/movie/XaD98b/Wdj36F/383957.mp4
 #EXTINF:-1 tvg-name="A Prisioneira De Bordeaux [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hhvnYGsWrg6GD1WJdbhzkIdKHka.jpg" group-title="Filmes | Legendados",A Prisioneira De Bordeaux [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/383952.mp4
-#EXTINF:-1 tvg-name="Miss Kobayashi's Dragon Maid: A Lonely Dragon Wants to Be Loved" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/udnoedTfNkI01LEZYmU50HJKy2R.jpg" group-title="Filmes | Lancamentos",Miss Kobayashi's Dragon Maid: A Lonely Dragon Wants to Be Loved
+#EXTINF:-1 tvg-name="Miss Kobayashi's Dragon Maid: A Lonely Dragon Wants to Be Loved" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/udnoedTfNkI01LEZYmU50HJKy2R.jpg" group-title="Filmes | 2026",Miss Kobayashi's Dragon Maid: A Lonely Dragon Wants to Be Loved
 http://opcional.eu/movie/XaD98b/Wdj36F/383943.mp4
 #EXTINF:-1 tvg-name="Miss Kobayashi's Dragon Maid: A Lonely Dragon Wants to Be Loved" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/udnoedTfNkI01LEZYmU50HJKy2R.jpg" group-title="Filmes | Animacao",Miss Kobayashi's Dragon Maid: A Lonely Dragon Wants to Be Loved
 http://opcional.eu/movie/XaD98b/Wdj36F/383943.mp4
 #EXTINF:-1 tvg-name="Miss Kobayashi's Dragon Maid: A Lonely Dragon Wants to Be Loved [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/udnoedTfNkI01LEZYmU50HJKy2R.jpg" group-title="Filmes | Legendados",Miss Kobayashi's Dragon Maid: A Lonely Dragon Wants to Be Loved [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/383942.mp4
-#EXTINF:-1 tvg-name="Birthrite" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4ozeV62H7CGWprsCrif2lax8dHO.jpg" group-title="Filmes | Lancamentos",Birthrite
+#EXTINF:-1 tvg-name="Birthrite" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4ozeV62H7CGWprsCrif2lax8dHO.jpg" group-title="Filmes | 2026",Birthrite
 http://opcional.eu/movie/XaD98b/Wdj36F/383934.mp4
 #EXTINF:-1 tvg-name="Birthrite" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4ozeV62H7CGWprsCrif2lax8dHO.jpg" group-title="Filmes | Suspense",Birthrite
 http://opcional.eu/movie/XaD98b/Wdj36F/383934.mp4
@@ -1669,19 +1720,19 @@ http://opcional.eu/movie/XaD98b/Wdj36F/383934.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/383933.mp4
 #EXTINF:-1 tvg-name="Birthrite [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4ozeV62H7CGWprsCrif2lax8dHO.jpg" group-title="Filmes | Legendados",Birthrite [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/383932.mp4
-#EXTINF:-1 tvg-name="Maridos em Ação" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hmXqpIVDBZwyqDy2rhF6GKXVZYD.jpg" group-title="Filmes | Lancamentos",Maridos em Ação
+#EXTINF:-1 tvg-name="Maridos em Ação" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hmXqpIVDBZwyqDy2rhF6GKXVZYD.jpg" group-title="Filmes | 2026",Maridos em Ação
 http://opcional.eu/movie/XaD98b/Wdj36F/383931.mp4
 #EXTINF:-1 tvg-name="Maridos em Ação" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hmXqpIVDBZwyqDy2rhF6GKXVZYD.jpg" group-title="Filmes | Comedia",Maridos em Ação
 http://opcional.eu/movie/XaD98b/Wdj36F/383931.mp4
 #EXTINF:-1 tvg-name="O Livro de Colorir [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/x9FrNwyZUFzRrAfElRqex9GLu9Y.jpg" group-title="Filmes | Legendados",O Livro de Colorir [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/383930.mp4
-#EXTINF:-1 tvg-name="Mensagens para Isabelle" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nf7N5j407xPTOEPG0feJJbKFNRd.jpg" group-title="Filmes | Lancamentos",Mensagens para Isabelle
+#EXTINF:-1 tvg-name="Mensagens para Isabelle" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nf7N5j407xPTOEPG0feJJbKFNRd.jpg" group-title="Filmes | 2026",Mensagens para Isabelle
 http://opcional.eu/movie/XaD98b/Wdj36F/383928.mp4
 #EXTINF:-1 tvg-name="Mensagens para Isabelle" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nf7N5j407xPTOEPG0feJJbKFNRd.jpg" group-title="Filmes | Romance",Mensagens para Isabelle
 http://opcional.eu/movie/XaD98b/Wdj36F/383928.mp4
 #EXTINF:-1 tvg-name="Mensagens para Isabelle [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nf7N5j407xPTOEPG0feJJbKFNRd.jpg" group-title="Filmes | Legendados",Mensagens para Isabelle [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/383927.mp4
-#EXTINF:-1 tvg-name="London Calling" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/42Ixw7NT065gMobpKOVwFq2oeFC.jpg" group-title="Filmes | Lancamentos",London Calling
+#EXTINF:-1 tvg-name="London Calling" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/42Ixw7NT065gMobpKOVwFq2oeFC.jpg" group-title="Filmes | 2026",London Calling
 http://opcional.eu/movie/XaD98b/Wdj36F/383924.mp4
 #EXTINF:-1 tvg-name="London Calling" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/42Ixw7NT065gMobpKOVwFq2oeFC.jpg" group-title="Filmes | Acao",London Calling
 http://opcional.eu/movie/XaD98b/Wdj36F/383924.mp4
@@ -1695,7 +1746,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/383886.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/383816.mp4
 #EXTINF:-1 tvg-name="Sua Culpa: Londres 4K [DV][HDR]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uXQKhfO4Qf7FodbsJbXacX3Tgbc.jpg" group-title="Filmes | 4K",Sua Culpa: Londres 4K [DV][HDR]
 http://opcional.eu/movie/XaD98b/Wdj36F/383780.mp4
-#EXTINF:-1 tvg-name="The Fires" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oYcbPtySSCbB4jzbZ89bf6qapsG.jpg" group-title="Filmes | Lancamentos",The Fires
+#EXTINF:-1 tvg-name="The Fires" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oYcbPtySSCbB4jzbZ89bf6qapsG.jpg" group-title="Filmes | 2026",The Fires
 http://opcional.eu/movie/XaD98b/Wdj36F/383779.mp4
 #EXTINF:-1 tvg-name="The Fires" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oYcbPtySSCbB4jzbZ89bf6qapsG.jpg" group-title="Filmes | Suspense",The Fires
 http://opcional.eu/movie/XaD98b/Wdj36F/383779.mp4
@@ -1703,13 +1754,13 @@ http://opcional.eu/movie/XaD98b/Wdj36F/383779.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/383778.mp4
 #EXTINF:-1 tvg-name="High Forces [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b8xNJ39aOtEk3I7MFt8XJuN2bGS.jpg" group-title="Filmes | Legendados",High Forces [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/383777.mp4
-#EXTINF:-1 tvg-name="Hokum: O Pesadelo da Bruxa" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l8tUMXgpEtSHuHjipX3rrOtCfe1.jpg" group-title="Filmes | Lancamentos",Hokum: O Pesadelo da Bruxa
+#EXTINF:-1 tvg-name="Hokum: O Pesadelo da Bruxa" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l8tUMXgpEtSHuHjipX3rrOtCfe1.jpg" group-title="Filmes | 2026",Hokum: O Pesadelo da Bruxa
 http://opcional.eu/movie/XaD98b/Wdj36F/383775.mp4
 #EXTINF:-1 tvg-name="Hokum: O Pesadelo da Bruxa" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l8tUMXgpEtSHuHjipX3rrOtCfe1.jpg" group-title="Filmes | Terror",Hokum: O Pesadelo da Bruxa
 http://opcional.eu/movie/XaD98b/Wdj36F/383775.mp4
 #EXTINF:-1 tvg-name="Hokum: O Pesadelo da Bruxa [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l8tUMXgpEtSHuHjipX3rrOtCfe1.jpg" group-title="Filmes | Legendados",Hokum: O Pesadelo da Bruxa [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/383774.mp4
-#EXTINF:-1 tvg-name="Exit 8" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/naszJRWpzgbrR9vdifVoQ9IpNqW.jpg" group-title="Filmes | Lancamentos",Exit 8
+#EXTINF:-1 tvg-name="Exit 8" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/naszJRWpzgbrR9vdifVoQ9IpNqW.jpg" group-title="Filmes | 2026",Exit 8
 http://opcional.eu/movie/XaD98b/Wdj36F/383773.mp4
 #EXTINF:-1 tvg-name="Exit 8" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/naszJRWpzgbrR9vdifVoQ9IpNqW.jpg" group-title="Filmes | Terror",Exit 8
 http://opcional.eu/movie/XaD98b/Wdj36F/383773.mp4
@@ -1719,7 +1770,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/383772.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/383717.mp4
 #EXTINF:-1 tvg-name="Pressão [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3hNyaAWeiSlbXxCaFOEqRJNYLpw.jpg" group-title="Filmes | Legendados",Pressão [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/383705.mp4
-#EXTINF:-1 tvg-name="Amor Paterno" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hw0hAOPBJtsg2a1moUJFAZg7rZA.jpg" group-title="Filmes | Lancamentos",Amor Paterno
+#EXTINF:-1 tvg-name="Amor Paterno" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hw0hAOPBJtsg2a1moUJFAZg7rZA.jpg" group-title="Filmes | 2026",Amor Paterno
 http://opcional.eu/movie/XaD98b/Wdj36F/383704.mp4
 #EXTINF:-1 tvg-name="Amor Paterno" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hw0hAOPBJtsg2a1moUJFAZg7rZA.jpg" group-title="Filmes | Drama",Amor Paterno
 http://opcional.eu/movie/XaD98b/Wdj36F/383704.mp4
@@ -1727,7 +1778,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/383704.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/383703.mp4
 #EXTINF:-1 tvg-name="Never Change! [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yuNToCHZyZybJQ89HSiAR91JEiI.jpg" group-title="Filmes | Legendados",Never Change! [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/383702.mp4
-#EXTINF:-1 tvg-name="A Magia do Natal" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rsbPDYySA4XhSCz9HTgBAqpZNuh.jpg" group-title="Filmes | Lancamentos",A Magia do Natal
+#EXTINF:-1 tvg-name="A Magia do Natal" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rsbPDYySA4XhSCz9HTgBAqpZNuh.jpg" group-title="Filmes | 2026",A Magia do Natal
 http://opcional.eu/movie/XaD98b/Wdj36F/383701.mp4
 #EXTINF:-1 tvg-name="A Magia do Natal" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rsbPDYySA4XhSCz9HTgBAqpZNuh.jpg" group-title="Filmes | Acao",A Magia do Natal
 http://opcional.eu/movie/XaD98b/Wdj36F/383701.mp4
@@ -1737,13 +1788,13 @@ http://opcional.eu/movie/XaD98b/Wdj36F/383700.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/383699.mp4
 #EXTINF:-1 tvg-name="Um Triste Belo Mundo [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cOJkkfI9SzXxqoPjc3MttsqGsxr.jpg" group-title="Filmes | Legendados",Um Triste Belo Mundo [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/383698.mp4
-#EXTINF:-1 tvg-name="Sua Culpa: Londres" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uXQKhfO4Qf7FodbsJbXacX3Tgbc.jpg" group-title="Filmes | Lancamentos",Sua Culpa: Londres
+#EXTINF:-1 tvg-name="Sua Culpa: Londres" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uXQKhfO4Qf7FodbsJbXacX3Tgbc.jpg" group-title="Filmes | 2026",Sua Culpa: Londres
 http://opcional.eu/movie/XaD98b/Wdj36F/383676.mp4
 #EXTINF:-1 tvg-name="Sua Culpa: Londres" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uXQKhfO4Qf7FodbsJbXacX3Tgbc.jpg" group-title="Filmes | Romance",Sua Culpa: Londres
 http://opcional.eu/movie/XaD98b/Wdj36F/383676.mp4
 #EXTINF:-1 tvg-name="Sua Culpa: Londres [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uXQKhfO4Qf7FodbsJbXacX3Tgbc.jpg" group-title="Filmes | Legendados",Sua Culpa: Londres [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/383675.mp4
-#EXTINF:-1 tvg-name="O Dia do Massacre" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a5mvIkBXd424rby42fO7T5d5kk6.jpg" group-title="Filmes | Lancamentos",O Dia do Massacre
+#EXTINF:-1 tvg-name="O Dia do Massacre" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a5mvIkBXd424rby42fO7T5d5kk6.jpg" group-title="Filmes | 2026",O Dia do Massacre
 http://opcional.eu/movie/XaD98b/Wdj36F/383674.mp4
 #EXTINF:-1 tvg-name="O Dia do Massacre" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a5mvIkBXd424rby42fO7T5d5kk6.jpg" group-title="Filmes | Terror",O Dia do Massacre
 http://opcional.eu/movie/XaD98b/Wdj36F/383674.mp4
@@ -1753,7 +1804,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/383673.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/383672.mp4
 #EXTINF:-1 tvg-name="NASA, Nazis and the Space Race [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3tAvHt1EkLjXytSx1ovMDOlEEEw.jpg" group-title="Filmes | Legendados",NASA, Nazis and the Space Race [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/383653.mp4
-#EXTINF:-1 tvg-name="A Família que Escolhi" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b6mTPplRvjtWUTwJQf90sZLrOFI.jpg" group-title="Filmes | Lancamentos",A Família que Escolhi
+#EXTINF:-1 tvg-name="A Família que Escolhi" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b6mTPplRvjtWUTwJQf90sZLrOFI.jpg" group-title="Filmes | 2026",A Família que Escolhi
 http://opcional.eu/movie/XaD98b/Wdj36F/383652.mp4
 #EXTINF:-1 tvg-name="A Família que Escolhi" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b6mTPplRvjtWUTwJQf90sZLrOFI.jpg" group-title="Filmes | Romance",A Família que Escolhi
 http://opcional.eu/movie/XaD98b/Wdj36F/383652.mp4
@@ -1939,11 +1990,11 @@ http://opcional.eu/movie/XaD98b/Wdj36F/383304.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/383303.mp4
 #EXTINF:-1 tvg-name="Resistência [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a2CroeECoXPpvJlbUxtrfDd4Rih.jpg" group-title="Filmes | Legendados",Resistência [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/383276.mp4
-#EXTINF:-1 tvg-name="Resistência" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a2CroeECoXPpvJlbUxtrfDd4Rih.jpg" group-title="Filmes | Lancamentos",Resistência
+#EXTINF:-1 tvg-name="Resistência" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a2CroeECoXPpvJlbUxtrfDd4Rih.jpg" group-title="Filmes | 2026",Resistência
 http://opcional.eu/movie/XaD98b/Wdj36F/383275.mp4
 #EXTINF:-1 tvg-name="Resistência" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a2CroeECoXPpvJlbUxtrfDd4Rih.jpg" group-title="Filmes | Ficcao",Resistência
 http://opcional.eu/movie/XaD98b/Wdj36F/383275.mp4
-#EXTINF:-1 tvg-name="undertone" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2PFgFMnrdCPXWiZl1PUvky7Mo9D.jpg" group-title="Filmes | Lancamentos",undertone
+#EXTINF:-1 tvg-name="undertone" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2PFgFMnrdCPXWiZl1PUvky7Mo9D.jpg" group-title="Filmes | 2026",undertone
 http://opcional.eu/movie/XaD98b/Wdj36F/383274.mp4
 #EXTINF:-1 tvg-name="undertone" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2PFgFMnrdCPXWiZl1PUvky7Mo9D.jpg" group-title="Filmes | Terror",undertone
 http://opcional.eu/movie/XaD98b/Wdj36F/383274.mp4
@@ -1955,7 +2006,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/383268.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/383215.mp4
 #EXTINF:-1 tvg-name="Projeto Internato 4K" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7Fpse7kK9AmNYHczkhQs2aQ7mUS.jpg" group-title="Filmes | 4K",Projeto Internato 4K
 http://opcional.eu/movie/XaD98b/Wdj36F/383207.mp4
-#EXTINF:-1 tvg-name="Projeto Internato" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/boefNT9mmIP7giAc76XJb0fpxRj.jpg" group-title="Filmes | Lancamentos",Projeto Internato
+#EXTINF:-1 tvg-name="Projeto Internato" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/boefNT9mmIP7giAc76XJb0fpxRj.jpg" group-title="Filmes | 2026",Projeto Internato
 http://opcional.eu/movie/XaD98b/Wdj36F/383204.mp4
 #EXTINF:-1 tvg-name="Projeto Internato" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/boefNT9mmIP7giAc76XJb0fpxRj.jpg" group-title="Filmes | Acao",Projeto Internato
 http://opcional.eu/movie/XaD98b/Wdj36F/383204.mp4
@@ -1965,29 +2016,29 @@ http://opcional.eu/movie/XaD98b/Wdj36F/383203.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/383159.mp4
 #EXTINF:-1 tvg-name="O Sítio [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zLDCdvBb6WKMGuLpUmnOeN1Xo9w.jpg" group-title="Filmes | Legendados",O Sítio [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/383158.mp4
-#EXTINF:-1 tvg-name="Pequenas Cartas Obscenas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lxplNecJQ0aKQEYLaZsz6ucbwko.jpg" group-title="Filmes | Lancamentos",Pequenas Cartas Obscenas
+#EXTINF:-1 tvg-name="Pequenas Cartas Obscenas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lxplNecJQ0aKQEYLaZsz6ucbwko.jpg" group-title="Filmes | 2026",Pequenas Cartas Obscenas
 http://opcional.eu/movie/XaD98b/Wdj36F/383157.mp4
 #EXTINF:-1 tvg-name="Pequenas Cartas Obscenas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lxplNecJQ0aKQEYLaZsz6ucbwko.jpg" group-title="Filmes | Comedia",Pequenas Cartas Obscenas
 http://opcional.eu/movie/XaD98b/Wdj36F/383157.mp4
 #EXTINF:-1 tvg-name="Pequenas Cartas Obscenas [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lxplNecJQ0aKQEYLaZsz6ucbwko.jpg" group-title="Filmes | Legendados",Pequenas Cartas Obscenas [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/383156.mp4
-#EXTINF:-1 tvg-name="Um Pai em Apuros" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s99RBLQXE0GaqrlprP1HwV5HOQO.jpg" group-title="Filmes | Lancamentos",Um Pai em Apuros
+#EXTINF:-1 tvg-name="Um Pai em Apuros" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s99RBLQXE0GaqrlprP1HwV5HOQO.jpg" group-title="Filmes | 2026",Um Pai em Apuros
 http://opcional.eu/movie/XaD98b/Wdj36F/383155.mp4
 #EXTINF:-1 tvg-name="Um Pai em Apuros" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s99RBLQXE0GaqrlprP1HwV5HOQO.jpg" group-title="Filmes | Nacionais",Um Pai em Apuros
 http://opcional.eu/movie/XaD98b/Wdj36F/383155.mp4
-#EXTINF:-1 tvg-name="The Golden Voice" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/exQZhSIBY79HEetphEZOC9VGuhm.jpg" group-title="Filmes | Lancamentos",The Golden Voice
+#EXTINF:-1 tvg-name="The Golden Voice" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/exQZhSIBY79HEetphEZOC9VGuhm.jpg" group-title="Filmes | 2026",The Golden Voice
 http://opcional.eu/movie/XaD98b/Wdj36F/383139.mp4
 #EXTINF:-1 tvg-name="The Golden Voice" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/exQZhSIBY79HEetphEZOC9VGuhm.jpg" group-title="Filmes | Drama",The Golden Voice
 http://opcional.eu/movie/XaD98b/Wdj36F/383139.mp4
 #EXTINF:-1 tvg-name="The Golden Voice [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/exQZhSIBY79HEetphEZOC9VGuhm.jpg" group-title="Filmes | Legendados",The Golden Voice [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/383138.mp4
-#EXTINF:-1 tvg-name="Oak" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lcjQ3b8LS464bl36Br9HXni6Y0c.jpg" group-title="Filmes | Lancamentos",Oak
+#EXTINF:-1 tvg-name="Oak" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lcjQ3b8LS464bl36Br9HXni6Y0c.jpg" group-title="Filmes | 2026",Oak
 http://opcional.eu/movie/XaD98b/Wdj36F/383137.mp4
 #EXTINF:-1 tvg-name="Oak" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lcjQ3b8LS464bl36Br9HXni6Y0c.jpg" group-title="Filmes | Terror",Oak
 http://opcional.eu/movie/XaD98b/Wdj36F/383137.mp4
 #EXTINF:-1 tvg-name="Oak [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lcjQ3b8LS464bl36Br9HXni6Y0c.jpg" group-title="Filmes | Legendados",Oak [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/383136.mp4
-#EXTINF:-1 tvg-name="Misdirection" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z7padnoIDHbmxPdqEHryhqlaVqc.jpg" group-title="Filmes | Lancamentos",Misdirection
+#EXTINF:-1 tvg-name="Misdirection" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z7padnoIDHbmxPdqEHryhqlaVqc.jpg" group-title="Filmes | 2026",Misdirection
 http://opcional.eu/movie/XaD98b/Wdj36F/383135.mp4
 #EXTINF:-1 tvg-name="Misdirection" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z7padnoIDHbmxPdqEHryhqlaVqc.jpg" group-title="Filmes | Suspense",Misdirection
 http://opcional.eu/movie/XaD98b/Wdj36F/383135.mp4
@@ -1995,13 +2046,13 @@ http://opcional.eu/movie/XaD98b/Wdj36F/383135.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/383134.mp4
 #EXTINF:-1 tvg-name="Boa Sorte, Divirta-se, Não Morra 4K [DV][HDR]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uy9KPHgJpxXHCzn4vPzuGkApzC8.jpg" group-title="Filmes | 4K",Boa Sorte, Divirta-se, Não Morra 4K [DV][HDR]
 http://opcional.eu/movie/XaD98b/Wdj36F/383128.mp4
-#EXTINF:-1 tvg-name="Instinto Materno" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eosXE1PPq4bnYjyLl7MsM3EvH5G.jpg" group-title="Filmes | Lancamentos",Instinto Materno
+#EXTINF:-1 tvg-name="Instinto Materno" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eosXE1PPq4bnYjyLl7MsM3EvH5G.jpg" group-title="Filmes | 2026",Instinto Materno
 http://opcional.eu/movie/XaD98b/Wdj36F/383108.mp4
 #EXTINF:-1 tvg-name="Instinto Materno" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eosXE1PPq4bnYjyLl7MsM3EvH5G.jpg" group-title="Documentarios",Instinto Materno
 http://opcional.eu/movie/XaD98b/Wdj36F/383108.mp4
 #EXTINF:-1 tvg-name="Instinto Materno [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eosXE1PPq4bnYjyLl7MsM3EvH5G.jpg" group-title="Filmes | Legendados",Instinto Materno [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/383107.mp4
-#EXTINF:-1 tvg-name="Sou a Frankelda" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rh3HNzV7o8ouH4NnCuL76OFPFBF.jpg" group-title="Filmes | Lancamentos",Sou a Frankelda
+#EXTINF:-1 tvg-name="Sou a Frankelda" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rh3HNzV7o8ouH4NnCuL76OFPFBF.jpg" group-title="Filmes | 2026",Sou a Frankelda
 http://opcional.eu/movie/XaD98b/Wdj36F/383105.mp4
 #EXTINF:-1 tvg-name="Sou a Frankelda" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rh3HNzV7o8ouH4NnCuL76OFPFBF.jpg" group-title="Filmes | Animacao",Sou a Frankelda
 http://opcional.eu/movie/XaD98b/Wdj36F/383105.mp4
@@ -2011,7 +2062,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/383104.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/383102.mp4
 #EXTINF:-1 tvg-name="Deixa Acontecer [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2ZSVfcrRiuWuE3pCubfOMmD41dU.jpg" group-title="Filmes | Legendados",Deixa Acontecer [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/383028.mp4
-#EXTINF:-1 tvg-name="Deixa Acontecer" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2ZSVfcrRiuWuE3pCubfOMmD41dU.jpg" group-title="Filmes | Lancamentos",Deixa Acontecer
+#EXTINF:-1 tvg-name="Deixa Acontecer" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2ZSVfcrRiuWuE3pCubfOMmD41dU.jpg" group-title="Filmes | 2026",Deixa Acontecer
 http://opcional.eu/movie/XaD98b/Wdj36F/383022.mp4
 #EXTINF:-1 tvg-name="Deixa Acontecer" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2ZSVfcrRiuWuE3pCubfOMmD41dU.jpg" group-title="Filmes | Nacionais",Deixa Acontecer
 http://opcional.eu/movie/XaD98b/Wdj36F/383022.mp4
@@ -2115,7 +2166,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/382969.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/382957.mp4
 #EXTINF:-1 tvg-name="Por Cima do seu Cadáver 4K [HDR]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/i9tMHmhq8m1c4xOJofn7lqzXDvj.jpg" group-title="Filmes | 4K",Por Cima do seu Cadáver 4K [HDR]
 http://opcional.eu/movie/XaD98b/Wdj36F/382955.mp4
-#EXTINF:-1 tvg-name="Hearts on Fire" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lDoCR7MoG1QX5PAQBorbj5aXR3C.jpg" group-title="Filmes | Lancamentos",Hearts on Fire
+#EXTINF:-1 tvg-name="Hearts on Fire" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lDoCR7MoG1QX5PAQBorbj5aXR3C.jpg" group-title="Filmes | 2026",Hearts on Fire
 http://opcional.eu/movie/XaD98b/Wdj36F/382948.mp4
 #EXTINF:-1 tvg-name="Hearts on Fire" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lDoCR7MoG1QX5PAQBorbj5aXR3C.jpg" group-title="Filmes | Comedia",Hearts on Fire
 http://opcional.eu/movie/XaD98b/Wdj36F/382948.mp4
@@ -2123,17 +2174,17 @@ http://opcional.eu/movie/XaD98b/Wdj36F/382948.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/382945.mp4
 #EXTINF:-1 tvg-name="Boa Sorte, Divirta-se, Não Morra [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uy9KPHgJpxXHCzn4vPzuGkApzC8.jpg" group-title="Filmes | Legendados",Boa Sorte, Divirta-se, Não Morra [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/382920.mp4
-#EXTINF:-1 tvg-name="Boa Sorte, Divirta-se, Não Morra" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uy9KPHgJpxXHCzn4vPzuGkApzC8.jpg" group-title="Filmes | Lancamentos",Boa Sorte, Divirta-se, Não Morra
+#EXTINF:-1 tvg-name="Boa Sorte, Divirta-se, Não Morra" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uy9KPHgJpxXHCzn4vPzuGkApzC8.jpg" group-title="Filmes | 2026",Boa Sorte, Divirta-se, Não Morra
 http://opcional.eu/movie/XaD98b/Wdj36F/382919.mp4
 #EXTINF:-1 tvg-name="Boa Sorte, Divirta-se, Não Morra" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uy9KPHgJpxXHCzn4vPzuGkApzC8.jpg" group-title="Filmes | Ficcao",Boa Sorte, Divirta-se, Não Morra
 http://opcional.eu/movie/XaD98b/Wdj36F/382919.mp4
-#EXTINF:-1 tvg-name="The Dutchman" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v7CCosgX9LcSpt7bXmqw5OzTFTV.jpg" group-title="Filmes | Lancamentos",The Dutchman
+#EXTINF:-1 tvg-name="The Dutchman" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v7CCosgX9LcSpt7bXmqw5OzTFTV.jpg" group-title="Filmes | 2026",The Dutchman
 http://opcional.eu/movie/XaD98b/Wdj36F/382899.mp4
 #EXTINF:-1 tvg-name="The Dutchman" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v7CCosgX9LcSpt7bXmqw5OzTFTV.jpg" group-title="Filmes | Drama",The Dutchman
 http://opcional.eu/movie/XaD98b/Wdj36F/382899.mp4
 #EXTINF:-1 tvg-name="The Dutchman [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v7CCosgX9LcSpt7bXmqw5OzTFTV.jpg" group-title="Filmes | Legendados",The Dutchman [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/382898.mp4
-#EXTINF:-1 tvg-name="Badh" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wTjHKLhdbj99GBYAzaxR6INx758.jpg" group-title="Filmes | Lancamentos",Badh
+#EXTINF:-1 tvg-name="Badh" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wTjHKLhdbj99GBYAzaxR6INx758.jpg" group-title="Filmes | 2026",Badh
 http://opcional.eu/movie/XaD98b/Wdj36F/382896.mp4
 #EXTINF:-1 tvg-name="Badh" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wTjHKLhdbj99GBYAzaxR6INx758.jpg" group-title="Filmes | Acao",Badh
 http://opcional.eu/movie/XaD98b/Wdj36F/382896.mp4
@@ -2141,7 +2192,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/382896.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/382895.mp4
 #EXTINF:-1 tvg-name="Plight [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/so6UW5hTAfcu19C2Tc8Pqp5Z2yX.jpg" group-title="Filmes | Legendados",Plight [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/382884.mp4
-#EXTINF:-1 tvg-name="Os Encantados" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ofMQvuCiHpBAWDOe7PPUe6aL2sC.jpg" group-title="Filmes | Lancamentos",Os Encantados
+#EXTINF:-1 tvg-name="Os Encantados" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ofMQvuCiHpBAWDOe7PPUe6aL2sC.jpg" group-title="Filmes | 2026",Os Encantados
 http://opcional.eu/movie/XaD98b/Wdj36F/382873.mp4
 #EXTINF:-1 tvg-name="Os Encantados" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ofMQvuCiHpBAWDOe7PPUe6aL2sC.jpg" group-title="Filmes | Drama",Os Encantados
 http://opcional.eu/movie/XaD98b/Wdj36F/382873.mp4
@@ -2241,17 +2292,17 @@ http://opcional.eu/movie/XaD98b/Wdj36F/382813.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/382812.mp4
 #EXTINF:-1 tvg-name="A Caçada [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mDt3GkephI5yrRsEgLfdo3MYxyj.jpg" group-title="Filmes | Legendados",A Caçada [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/382811.mp4
-#EXTINF:-1 tvg-name="Cyclone" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mM7I4YLV2MB6PEEafFcj7DszPps.jpg" group-title="Filmes | Lancamentos",Cyclone
+#EXTINF:-1 tvg-name="Cyclone" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mM7I4YLV2MB6PEEafFcj7DszPps.jpg" group-title="Filmes | 2026",Cyclone
 http://opcional.eu/movie/XaD98b/Wdj36F/382809.mp4
 #EXTINF:-1 tvg-name="Cyclone" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mM7I4YLV2MB6PEEafFcj7DszPps.jpg" group-title="Filmes | Nacionais",Cyclone
 http://opcional.eu/movie/XaD98b/Wdj36F/382809.mp4
 #EXTINF:-1 tvg-name="Por Cima do seu Cadáver [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9ghTSDRXDYZagU9hOf285EjOmgD.jpg" group-title="Filmes | Legendados",Por Cima do seu Cadáver [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/382752.mp4
-#EXTINF:-1 tvg-name="Por Cima do seu Cadáver" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9ghTSDRXDYZagU9hOf285EjOmgD.jpg" group-title="Filmes | Lancamentos",Por Cima do seu Cadáver
+#EXTINF:-1 tvg-name="Por Cima do seu Cadáver" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9ghTSDRXDYZagU9hOf285EjOmgD.jpg" group-title="Filmes | 2026",Por Cima do seu Cadáver
 http://opcional.eu/movie/XaD98b/Wdj36F/382749.mp4
 #EXTINF:-1 tvg-name="Por Cima do seu Cadáver" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9ghTSDRXDYZagU9hOf285EjOmgD.jpg" group-title="Filmes | Acao",Por Cima do seu Cadáver
 http://opcional.eu/movie/XaD98b/Wdj36F/382749.mp4
-#EXTINF:-1 tvg-name="As Cores do Mal: Preto" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iLRaOUwqi7zTYl8x0CeZOMEihBu.jpg" group-title="Filmes | Lancamentos",As Cores do Mal: Preto
+#EXTINF:-1 tvg-name="As Cores do Mal: Preto" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iLRaOUwqi7zTYl8x0CeZOMEihBu.jpg" group-title="Filmes | 2026",As Cores do Mal: Preto
 http://opcional.eu/movie/XaD98b/Wdj36F/382748.mp4
 #EXTINF:-1 tvg-name="As Cores do Mal: Preto" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iLRaOUwqi7zTYl8x0CeZOMEihBu.jpg" group-title="Filmes | Crime",As Cores do Mal: Preto
 http://opcional.eu/movie/XaD98b/Wdj36F/382748.mp4
@@ -2445,13 +2496,13 @@ http://opcional.eu/movie/XaD98b/Wdj36F/382545.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/382544.mp4
 #EXTINF:-1 tvg-name="Michael 4K" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dueFqKLvjftnELZaGYwY7xinfaI.jpg" group-title="Filmes | 4K",Michael 4K
 http://opcional.eu/movie/XaD98b/Wdj36F/382542.mp4
-#EXTINF:-1 tvg-name="Um Filme de Cinema" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3nHh4tR52CmcqPc50F8Ih8fOpu4.jpg" group-title="Filmes | Lancamentos",Um Filme de Cinema
+#EXTINF:-1 tvg-name="Um Filme de Cinema" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3nHh4tR52CmcqPc50F8Ih8fOpu4.jpg" group-title="Filmes | 2026",Um Filme de Cinema
 http://opcional.eu/movie/XaD98b/Wdj36F/382531.mp4
 #EXTINF:-1 tvg-name="Um Filme de Cinema" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3nHh4tR52CmcqPc50F8Ih8fOpu4.jpg" group-title="Filmes | Nacionais",Um Filme de Cinema
 http://opcional.eu/movie/XaD98b/Wdj36F/382531.mp4
 #EXTINF:-1 tvg-name="Michael 4K [DV][HDR]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dueFqKLvjftnELZaGYwY7xinfaI.jpg" group-title="Filmes | 4K",Michael 4K [DV][HDR]
 http://opcional.eu/movie/XaD98b/Wdj36F/382530.mp4
-#EXTINF:-1 tvg-name="O Ritual" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fQv7neaPTFjBzvKkysAA6FXDIz7.jpg" group-title="Filmes | Lancamentos",O Ritual
+#EXTINF:-1 tvg-name="O Ritual" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fQv7neaPTFjBzvKkysAA6FXDIz7.jpg" group-title="Filmes | 2026",O Ritual
 http://opcional.eu/movie/XaD98b/Wdj36F/382529.mp4
 #EXTINF:-1 tvg-name="O Ritual" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fQv7neaPTFjBzvKkysAA6FXDIz7.jpg" group-title="Filmes | Terror",O Ritual
 http://opcional.eu/movie/XaD98b/Wdj36F/382529.mp4
@@ -2747,27 +2798,27 @@ http://opcional.eu/movie/XaD98b/Wdj36F/382261.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/382260.mp4
 #EXTINF:-1 tvg-name="007: A Serviço Secreto de Sua Majestade [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kIWHlj117qS4lutRo77xqOXJucF.jpg" group-title="Filmes | Legendados",007: A Serviço Secreto de Sua Majestade [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/382259.mp4
-#EXTINF:-1 tvg-name="Zico: O Samurai de Quintino" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jKnQxfKsvKLUBcznDi5OOQdrPtG.jpg" group-title="Filmes | Lancamentos",Zico: O Samurai de Quintino
+#EXTINF:-1 tvg-name="Zico: O Samurai de Quintino" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jKnQxfKsvKLUBcznDi5OOQdrPtG.jpg" group-title="Filmes | 2026",Zico: O Samurai de Quintino
 http://opcional.eu/movie/XaD98b/Wdj36F/381991.mp4
 #EXTINF:-1 tvg-name="Zico: O Samurai de Quintino" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jKnQxfKsvKLUBcznDi5OOQdrPtG.jpg" group-title="Filmes | Nacionais",Zico: O Samurai de Quintino
 http://opcional.eu/movie/XaD98b/Wdj36F/381991.mp4
-#EXTINF:-1 tvg-name="UFC Fight Night 278 Muhammad vs Bonfim (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/szJJreLYexjod1zLbLa0Or7Na81.jpg" group-title="Filmes | Lancamentos",UFC Fight Night 278 Muhammad vs Bonfim (2026)
+#EXTINF:-1 tvg-name="UFC Fight Night 278 Muhammad vs Bonfim (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/szJJreLYexjod1zLbLa0Or7Na81.jpg" group-title="Filmes | 2026",UFC Fight Night 278 Muhammad vs Bonfim (2026)
 http://opcional.eu/movie/XaD98b/Wdj36F/381990.mp4
 #EXTINF:-1 tvg-name="UFC Fight Night 278 Muhammad vs Bonfim (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/szJJreLYexjod1zLbLa0Or7Na81.jpg" group-title="Filmes | Acao",UFC Fight Night 278 Muhammad vs Bonfim (2026)
 http://opcional.eu/movie/XaD98b/Wdj36F/381990.mp4
-#EXTINF:-1 tvg-name="Que Horas Eu Te Pego?" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n4nKD8ZzZf1NxdBBxWBKq32VxNd.jpg" group-title="Filmes | Lancamentos",Que Horas Eu Te Pego?
+#EXTINF:-1 tvg-name="Que Horas Eu Te Pego?" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n4nKD8ZzZf1NxdBBxWBKq32VxNd.jpg" group-title="Filmes | 2026",Que Horas Eu Te Pego?
 http://opcional.eu/movie/XaD98b/Wdj36F/381988.mp4
 #EXTINF:-1 tvg-name="Que Horas Eu Te Pego?" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n4nKD8ZzZf1NxdBBxWBKq32VxNd.jpg" group-title="Filmes | Comedia",Que Horas Eu Te Pego?
 http://opcional.eu/movie/XaD98b/Wdj36F/381988.mp4
 #EXTINF:-1 tvg-name="Que Horas Eu Te Pego? [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n4nKD8ZzZf1NxdBBxWBKq32VxNd.jpg" group-title="Filmes | Legendados",Que Horas Eu Te Pego? [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/381987.mp4
-#EXTINF:-1 tvg-name="Mortal Kombat 2" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iILiJSRViTEcF23MHhGCbVm3mfW.jpg" group-title="Filmes | Lancamentos",Mortal Kombat 2
+#EXTINF:-1 tvg-name="Mortal Kombat 2" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iILiJSRViTEcF23MHhGCbVm3mfW.jpg" group-title="Filmes | 2026",Mortal Kombat 2
 http://opcional.eu/movie/XaD98b/Wdj36F/381986.mp4
 #EXTINF:-1 tvg-name="Mortal Kombat 2" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iILiJSRViTEcF23MHhGCbVm3mfW.jpg" group-title="Filmes | Acao",Mortal Kombat 2
 http://opcional.eu/movie/XaD98b/Wdj36F/381986.mp4
 #EXTINF:-1 tvg-name="Mortal Kombat 2 [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iILiJSRViTEcF23MHhGCbVm3mfW.jpg" group-title="Filmes | Legendados",Mortal Kombat 2 [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/381985.mp4
-#EXTINF:-1 tvg-name="Michael" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dueFqKLvjftnELZaGYwY7xinfaI.jpg" group-title="Filmes | Lancamentos",Michael
+#EXTINF:-1 tvg-name="Michael" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dueFqKLvjftnELZaGYwY7xinfaI.jpg" group-title="Filmes | 2026",Michael
 http://opcional.eu/movie/XaD98b/Wdj36F/381984.mp4
 #EXTINF:-1 tvg-name="Michael" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dueFqKLvjftnELZaGYwY7xinfaI.jpg" group-title="Filmes | Drama",Michael
 http://opcional.eu/movie/XaD98b/Wdj36F/381984.mp4
@@ -2775,7 +2826,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/381984.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/381983.mp4
 #EXTINF:-1 tvg-name="Abraham's Boys: A Dracula [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/owUZI7rRIN85TnXJY8gD9LdMiGU.jpg" group-title="Filmes | Legendados",Abraham's Boys: A Dracula [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/381982.mp4
-#EXTINF:-1 tvg-name="Sexa" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1IAaBE5cXURnvf7PvWddEaYSKH.jpg" group-title="Filmes | Lancamentos",Sexa
+#EXTINF:-1 tvg-name="Sexa" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1IAaBE5cXURnvf7PvWddEaYSKH.jpg" group-title="Filmes | 2026",Sexa
 http://opcional.eu/movie/XaD98b/Wdj36F/381981.mp4
 #EXTINF:-1 tvg-name="Sexa" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1IAaBE5cXURnvf7PvWddEaYSKH.jpg" group-title="Filmes | Nacionais",Sexa
 http://opcional.eu/movie/XaD98b/Wdj36F/381981.mp4
@@ -2859,19 +2910,19 @@ http://opcional.eu/movie/XaD98b/Wdj36F/381914.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/381913.mp4
 #EXTINF:-1 tvg-name="007 Contra GoldenEye [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iy2lzurX2whm3AmbQZboYzWHEua.jpg" group-title="Filmes | Legendados",007 Contra GoldenEye [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/381912.mp4
-#EXTINF:-1 tvg-name="Procurando Adam" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4XjCeSSuxGQZm6bJqt56kEGRqKL.jpg" group-title="Filmes | Lancamentos",Procurando Adam
+#EXTINF:-1 tvg-name="Procurando Adam" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4XjCeSSuxGQZm6bJqt56kEGRqKL.jpg" group-title="Filmes | 2026",Procurando Adam
 http://opcional.eu/movie/XaD98b/Wdj36F/381817.mp4
 #EXTINF:-1 tvg-name="Procurando Adam" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4XjCeSSuxGQZm6bJqt56kEGRqKL.jpg" group-title="Filmes | Suspense",Procurando Adam
 http://opcional.eu/movie/XaD98b/Wdj36F/381817.mp4
 #EXTINF:-1 tvg-name="Procurando Adam [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4XjCeSSuxGQZm6bJqt56kEGRqKL.jpg" group-title="Filmes | Legendados",Procurando Adam [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/381816.mp4
-#EXTINF:-1 tvg-name="Na Rota do Crime" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oaiKorwyK6hmgLLopaDrDtq1PoT.jpg" group-title="Filmes | Lancamentos",Na Rota do Crime
+#EXTINF:-1 tvg-name="Na Rota do Crime" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oaiKorwyK6hmgLLopaDrDtq1PoT.jpg" group-title="Filmes | 2026",Na Rota do Crime
 http://opcional.eu/movie/XaD98b/Wdj36F/381815.mp4
 #EXTINF:-1 tvg-name="Na Rota do Crime" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oaiKorwyK6hmgLLopaDrDtq1PoT.jpg" group-title="Filmes | Crime",Na Rota do Crime
 http://opcional.eu/movie/XaD98b/Wdj36F/381815.mp4
 #EXTINF:-1 tvg-name="Na Rota do Crime [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oaiKorwyK6hmgLLopaDrDtq1PoT.jpg" group-title="Filmes | Legendados",Na Rota do Crime [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/381814.mp4
-#EXTINF:-1 tvg-name="O Sussurro" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q0bphkSVusohktnIhtXzdimO6xR.jpg" group-title="Filmes | Lancamentos",O Sussurro
+#EXTINF:-1 tvg-name="O Sussurro" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q0bphkSVusohktnIhtXzdimO6xR.jpg" group-title="Filmes | 2026",O Sussurro
 http://opcional.eu/movie/XaD98b/Wdj36F/381813.mp4
 #EXTINF:-1 tvg-name="O Sussurro" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q0bphkSVusohktnIhtXzdimO6xR.jpg" group-title="Filmes | Terror",O Sussurro
 http://opcional.eu/movie/XaD98b/Wdj36F/381813.mp4
@@ -2879,17 +2930,17 @@ http://opcional.eu/movie/XaD98b/Wdj36F/381813.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/381812.mp4
 #EXTINF:-1 tvg-name="O Diabo Não Tem Descanso [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vr0srKM4kbLTxr7WuozVByVS59f.jpg" group-title="Filmes | Legendados",O Diabo Não Tem Descanso [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/381811.mp4
-#EXTINF:-1 tvg-name="Tetra: Acreditar de Novo" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2PMWvlka1fmMIycyiqWG5W8Qbwo.jpg" group-title="Filmes | Lancamentos",Tetra: Acreditar de Novo
+#EXTINF:-1 tvg-name="Tetra: Acreditar de Novo" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2PMWvlka1fmMIycyiqWG5W8Qbwo.jpg" group-title="Filmes | 2026",Tetra: Acreditar de Novo
 http://opcional.eu/movie/XaD98b/Wdj36F/381810.mp4
 #EXTINF:-1 tvg-name="Tetra: Acreditar de Novo" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2PMWvlka1fmMIycyiqWG5W8Qbwo.jpg" group-title="Filmes | Nacionais",Tetra: Acreditar de Novo
 http://opcional.eu/movie/XaD98b/Wdj36F/381810.mp4
 #EXTINF:-1 tvg-name="Tetra: Acreditar de Novo [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2PMWvlka1fmMIycyiqWG5W8Qbwo.jpg" group-title="Filmes | Legendados",Tetra: Acreditar de Novo [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/381809.mp4
-#EXTINF:-1 tvg-name="Teca e Tuti: Uma Noite na Biblioteca" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/714PRioheNIkcVCVvhDr03hpMCx.jpg" group-title="Filmes | Lancamentos",Teca e Tuti: Uma Noite na Biblioteca
+#EXTINF:-1 tvg-name="Teca e Tuti: Uma Noite na Biblioteca" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/714PRioheNIkcVCVvhDr03hpMCx.jpg" group-title="Filmes | 2026",Teca e Tuti: Uma Noite na Biblioteca
 http://opcional.eu/movie/XaD98b/Wdj36F/381808.mp4
 #EXTINF:-1 tvg-name="Teca e Tuti: Uma Noite na Biblioteca" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/714PRioheNIkcVCVvhDr03hpMCx.jpg" group-title="Filmes | Animacao",Teca e Tuti: Uma Noite na Biblioteca
 http://opcional.eu/movie/XaD98b/Wdj36F/381808.mp4
-#EXTINF:-1 tvg-name="A Casa de Verão" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3AfFhBDKf0BuXnjnoE0p1zzd1Uj.jpg" group-title="Filmes | Lancamentos",A Casa de Verão
+#EXTINF:-1 tvg-name="A Casa de Verão" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3AfFhBDKf0BuXnjnoE0p1zzd1Uj.jpg" group-title="Filmes | 2026",A Casa de Verão
 http://opcional.eu/movie/XaD98b/Wdj36F/381807.mp4
 #EXTINF:-1 tvg-name="A Casa de Verão" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3AfFhBDKf0BuXnjnoE0p1zzd1Uj.jpg" group-title="Filmes | Romance",A Casa de Verão
 http://opcional.eu/movie/XaD98b/Wdj36F/381807.mp4
@@ -2897,21 +2948,21 @@ http://opcional.eu/movie/XaD98b/Wdj36F/381807.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/381806.mp4
 #EXTINF:-1 tvg-name="Signal One [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bi7Aeaozl51cd5K6vAn8tI1lOW0.jpg" group-title="Filmes | Legendados",Signal One [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/381805.mp4
-#EXTINF:-1 tvg-name="Self" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8QLdURh8IamauETu5wZ6yDZKlhm.jpg" group-title="Filmes | Lancamentos",Self
+#EXTINF:-1 tvg-name="Self" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8QLdURh8IamauETu5wZ6yDZKlhm.jpg" group-title="Filmes | 2026",Self
 http://opcional.eu/movie/XaD98b/Wdj36F/381804.mp4
 #EXTINF:-1 tvg-name="Self" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8QLdURh8IamauETu5wZ6yDZKlhm.jpg" group-title="Filmes | Nacionais",Self
 http://opcional.eu/movie/XaD98b/Wdj36F/381804.mp4
-#EXTINF:-1 tvg-name="Rio de Sangue" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k6afis4jZrXZZ9ImvZD9NW9qhyB.jpg" group-title="Filmes | Lancamentos",Rio de Sangue
+#EXTINF:-1 tvg-name="Rio de Sangue" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k6afis4jZrXZZ9ImvZD9NW9qhyB.jpg" group-title="Filmes | 2026",Rio de Sangue
 http://opcional.eu/movie/XaD98b/Wdj36F/381803.mp4
 #EXTINF:-1 tvg-name="Rio de Sangue" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k6afis4jZrXZZ9ImvZD9NW9qhyB.jpg" group-title="Filmes | Nacionais",Rio de Sangue
 http://opcional.eu/movie/XaD98b/Wdj36F/381803.mp4
 #EXTINF:-1 tvg-name="Rio de Sangue [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k6afis4jZrXZZ9ImvZD9NW9qhyB.jpg" group-title="Filmes | Legendados",Rio de Sangue [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/381802.mp4
-#EXTINF:-1 tvg-name="Rio de Sangue 4K [DV][HDR]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k6afis4jZrXZZ9ImvZD9NW9qhyB.jpg" group-title="Filmes | Lancamentos",Rio de Sangue 4K [DV][HDR]
+#EXTINF:-1 tvg-name="Rio de Sangue 4K [DV][HDR]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k6afis4jZrXZZ9ImvZD9NW9qhyB.jpg" group-title="Filmes | 2026",Rio de Sangue 4K [DV][HDR]
 http://opcional.eu/movie/XaD98b/Wdj36F/381801.mp4
 #EXTINF:-1 tvg-name="Rio de Sangue 4K [DV][HDR]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k6afis4jZrXZZ9ImvZD9NW9qhyB.jpg" group-title="Filmes | Nacionais",Rio de Sangue 4K [DV][HDR]
 http://opcional.eu/movie/XaD98b/Wdj36F/381801.mp4
-#EXTINF:-1 tvg-name="Podolski" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ylgaqq0NdSlnrBRtWMePYvDlTDa.jpg" group-title="Filmes | Lancamentos",Podolski
+#EXTINF:-1 tvg-name="Podolski" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ylgaqq0NdSlnrBRtWMePYvDlTDa.jpg" group-title="Filmes | 2026",Podolski
 http://opcional.eu/movie/XaD98b/Wdj36F/381800.mp4
 #EXTINF:-1 tvg-name="Podolski" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ylgaqq0NdSlnrBRtWMePYvDlTDa.jpg" group-title="Documentarios",Podolski
 http://opcional.eu/movie/XaD98b/Wdj36F/381800.mp4
@@ -2919,7 +2970,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/381800.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/381799.mp4
 #EXTINF:-1 tvg-name="Our Uniform [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/snlg7HFl14pJLTROxdpG0i5EFDX.jpg" group-title="Filmes | Legendados",Our Uniform [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/381798.mp4
-#EXTINF:-1 tvg-name="Paixão de Escritório" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kN86jEhf5xeHTPwlVeZ1ZAW861r.jpg" group-title="Filmes | Lancamentos",Paixão de Escritório
+#EXTINF:-1 tvg-name="Paixão de Escritório" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kN86jEhf5xeHTPwlVeZ1ZAW861r.jpg" group-title="Filmes | 2026",Paixão de Escritório
 http://opcional.eu/movie/XaD98b/Wdj36F/381797.mp4
 #EXTINF:-1 tvg-name="Paixão de Escritório" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kN86jEhf5xeHTPwlVeZ1ZAW861r.jpg" group-title="Filmes | Romance",Paixão de Escritório
 http://opcional.eu/movie/XaD98b/Wdj36F/381797.mp4
@@ -2927,11 +2978,11 @@ http://opcional.eu/movie/XaD98b/Wdj36F/381797.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/381796.mp4
 #EXTINF:-1 tvg-name="Paixão de Escritório 4K [DV][HDR]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kN86jEhf5xeHTPwlVeZ1ZAW861r.jpg" group-title="Filmes | 4K",Paixão de Escritório 4K [DV][HDR]
 http://opcional.eu/movie/XaD98b/Wdj36F/381795.mp4
-#EXTINF:-1 tvg-name="O Deserto de Akin" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tW4s9OYGD6Y0QNHJ16ArjNKQXHD.jpg" group-title="Filmes | Lancamentos",O Deserto de Akin
+#EXTINF:-1 tvg-name="O Deserto de Akin" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tW4s9OYGD6Y0QNHJ16ArjNKQXHD.jpg" group-title="Filmes | 2026",O Deserto de Akin
 http://opcional.eu/movie/XaD98b/Wdj36F/381794.mp4
 #EXTINF:-1 tvg-name="O Deserto de Akin" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tW4s9OYGD6Y0QNHJ16ArjNKQXHD.jpg" group-title="Filmes | Nacionais",O Deserto de Akin
 http://opcional.eu/movie/XaD98b/Wdj36F/381794.mp4
-#EXTINF:-1 tvg-name="O Assassinato de Rachel Nickell" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ArCOJVC5fYvmsxEyzoxvgugJnon.jpg" group-title="Filmes | Lancamentos",O Assassinato de Rachel Nickell
+#EXTINF:-1 tvg-name="O Assassinato de Rachel Nickell" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ArCOJVC5fYvmsxEyzoxvgugJnon.jpg" group-title="Filmes | 2026",O Assassinato de Rachel Nickell
 http://opcional.eu/movie/XaD98b/Wdj36F/381793.mp4
 #EXTINF:-1 tvg-name="O Assassinato de Rachel Nickell" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ArCOJVC5fYvmsxEyzoxvgugJnon.jpg" group-title="Documentarios",O Assassinato de Rachel Nickell
 http://opcional.eu/movie/XaD98b/Wdj36F/381793.mp4
@@ -2939,7 +2990,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/381793.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/381792.mp4
 #EXTINF:-1 tvg-name="No.1 Sentai Gozyuger vs. Boonboomger [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ycGUy1cjJ2Fr2LtMscCWgtncoLW.jpg" group-title="Filmes | Legendados",No.1 Sentai Gozyuger vs. Boonboomger [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/381791.mp4
-#EXTINF:-1 tvg-name="México 1986" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3iRYwrs9JSKzGDXgyoHsFGYwMrz.jpg" group-title="Filmes | Lancamentos",México 1986
+#EXTINF:-1 tvg-name="México 1986" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3iRYwrs9JSKzGDXgyoHsFGYwMrz.jpg" group-title="Filmes | 2026",México 1986
 http://opcional.eu/movie/XaD98b/Wdj36F/381790.mp4
 #EXTINF:-1 tvg-name="México 1986" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3iRYwrs9JSKzGDXgyoHsFGYwMrz.jpg" group-title="Filmes | Comedia",México 1986
 http://opcional.eu/movie/XaD98b/Wdj36F/381790.mp4
@@ -2947,7 +2998,7 @@ http://opcional.eu/movie/XaD98b/Wdj36F/381790.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/381789.mp4
 #EXTINF:-1 tvg-name="JUJUTSU KAISEN: Hidden Inventory / Premature Death - The Movie [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tEYdXbQa7v7hchC2ZYkBbyKeCfL.jpg" group-title="Filmes | Legendados",JUJUTSU KAISEN: Hidden Inventory / Premature Death - The Movie [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/381788.mp4
-#EXTINF:-1 tvg-name="Inventário de Imagens Perdidas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AtkduDASfrH6uCqFbxtqAAkjMd7.jpg" group-title="Filmes | Lancamentos",Inventário de Imagens Perdidas
+#EXTINF:-1 tvg-name="Inventário de Imagens Perdidas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AtkduDASfrH6uCqFbxtqAAkjMd7.jpg" group-title="Filmes | 2026",Inventário de Imagens Perdidas
 http://opcional.eu/movie/XaD98b/Wdj36F/381787.mp4
 #EXTINF:-1 tvg-name="Inventário de Imagens Perdidas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AtkduDASfrH6uCqFbxtqAAkjMd7.jpg" group-title="Filmes | Nacionais",Inventário de Imagens Perdidas
 http://opcional.eu/movie/XaD98b/Wdj36F/381787.mp4
@@ -2959,65 +3010,65 @@ http://opcional.eu/movie/XaD98b/Wdj36F/381785.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/381784.mp4
 #EXTINF:-1 tvg-name="Capitão Astúcia" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s38IebV8UxxaIHUCQUrL93qAl2C.jpg" group-title="Filmes | Legendados",Capitão Astúcia
 http://opcional.eu/movie/XaD98b/Wdj36F/381783.mp4
-#EXTINF:-1 tvg-name="Capitão Astúcia" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s38IebV8UxxaIHUCQUrL93qAl2C.jpg" group-title="Filmes | Lancamentos",Capitão Astúcia
+#EXTINF:-1 tvg-name="Capitão Astúcia" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s38IebV8UxxaIHUCQUrL93qAl2C.jpg" group-title="Filmes | 2026",Capitão Astúcia
 http://opcional.eu/movie/XaD98b/Wdj36F/381782.mp4
 #EXTINF:-1 tvg-name="Capitão Astúcia" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s38IebV8UxxaIHUCQUrL93qAl2C.jpg" group-title="Filmes | Nacionais",Capitão Astúcia
 http://opcional.eu/movie/XaD98b/Wdj36F/381782.mp4
-#EXTINF:-1 tvg-name="Canção ao Longe" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qCeEr34cdnTH3djXzdTEQ0bvL15.jpg" group-title="Filmes | Lancamentos",Canção ao Longe
+#EXTINF:-1 tvg-name="Canção ao Longe" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qCeEr34cdnTH3djXzdTEQ0bvL15.jpg" group-title="Filmes | 2026",Canção ao Longe
 http://opcional.eu/movie/XaD98b/Wdj36F/381781.mp4
 #EXTINF:-1 tvg-name="Canção ao Longe" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qCeEr34cdnTH3djXzdTEQ0bvL15.jpg" group-title="Filmes | Nacionais",Canção ao Longe
 http://opcional.eu/movie/XaD98b/Wdj36F/381781.mp4
 #EXTINF:-1 tvg-name="Canção ao Longe [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qCeEr34cdnTH3djXzdTEQ0bvL15.jpg" group-title="Filmes | Legendados",Canção ao Longe [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/381780.mp4
-#EXTINF:-1 tvg-name="BLUE LOCK O FILME -EPISÓDIO NAGI-" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kIqHyb1IlcsJ9amtLcAIe5He3kG.jpg" group-title="Filmes | Lancamentos",BLUE LOCK O FILME -EPISÓDIO NAGI-
+#EXTINF:-1 tvg-name="BLUE LOCK O FILME -EPISÓDIO NAGI-" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kIqHyb1IlcsJ9amtLcAIe5He3kG.jpg" group-title="Filmes | 2026",BLUE LOCK O FILME -EPISÓDIO NAGI-
 http://opcional.eu/movie/XaD98b/Wdj36F/381779.mp4
 #EXTINF:-1 tvg-name="BLUE LOCK O FILME -EPISÓDIO NAGI-" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kIqHyb1IlcsJ9amtLcAIe5He3kG.jpg" group-title="Filmes | Animacao",BLUE LOCK O FILME -EPISÓDIO NAGI-
 http://opcional.eu/movie/XaD98b/Wdj36F/381779.mp4
 #EXTINF:-1 tvg-name="BLUE LOCK O FILME -EPISÓDIO NAGI- [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kIqHyb1IlcsJ9amtLcAIe5He3kG.jpg" group-title="Filmes | Legendados",BLUE LOCK O FILME -EPISÓDIO NAGI- [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/381778.mp4
-#EXTINF:-1 tvg-name="Beatriz Vira-folhas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vOGhRR60Xzfxdj1u4QqFnHCBJae.jpg" group-title="Filmes | Lancamentos",Beatriz Vira-folhas
+#EXTINF:-1 tvg-name="Beatriz Vira-folhas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vOGhRR60Xzfxdj1u4QqFnHCBJae.jpg" group-title="Filmes | 2026",Beatriz Vira-folhas
 http://opcional.eu/movie/XaD98b/Wdj36F/381777.mp4
 #EXTINF:-1 tvg-name="Beatriz Vira-folhas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vOGhRR60Xzfxdj1u4QqFnHCBJae.jpg" group-title="Filmes | Nacionais",Beatriz Vira-folhas
 http://opcional.eu/movie/XaD98b/Wdj36F/381777.mp4
 #EXTINF:-1 tvg-name="Andy Warhol: Um Sonho Americano [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1f5JXum0PqaQ6QHuckGSp99CdHd.jpg" group-title="Filmes | Legendados",Andy Warhol: Um Sonho Americano [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/381776.mp4
-#EXTINF:-1 tvg-name="A Desconhecida" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4RVwOa0lgMIIJNYccEQVvShHUNZ.jpg" group-title="Filmes | Lancamentos",A Desconhecida
+#EXTINF:-1 tvg-name="A Desconhecida" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4RVwOa0lgMIIJNYccEQVvShHUNZ.jpg" group-title="Filmes | 2026",A Desconhecida
 http://opcional.eu/movie/XaD98b/Wdj36F/381775.mp4
 #EXTINF:-1 tvg-name="A Desconhecida" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4RVwOa0lgMIIJNYccEQVvShHUNZ.jpg" group-title="Filmes | Suspense",A Desconhecida
 http://opcional.eu/movie/XaD98b/Wdj36F/381775.mp4
 #EXTINF:-1 tvg-name="A Desconhecida [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4RVwOa0lgMIIJNYccEQVvShHUNZ.jpg" group-title="Filmes | Legendados",A Desconhecida [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/381774.mp4
-#EXTINF:-1 tvg-name="Un monde merveilleux" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eiu1bJEpBQeq5eyNHzuMhYWaLF2.jpg" group-title="Filmes | Lancamentos",Un monde merveilleux
+#EXTINF:-1 tvg-name="Un monde merveilleux" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eiu1bJEpBQeq5eyNHzuMhYWaLF2.jpg" group-title="Filmes | 2026",Un monde merveilleux
 http://opcional.eu/movie/XaD98b/Wdj36F/381652.mp4
 #EXTINF:-1 tvg-name="Un monde merveilleux" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eiu1bJEpBQeq5eyNHzuMhYWaLF2.jpg" group-title="Filmes | Comedia",Un monde merveilleux
 http://opcional.eu/movie/XaD98b/Wdj36F/381652.mp4
 #EXTINF:-1 tvg-name="Un monde merveilleux [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eiu1bJEpBQeq5eyNHzuMhYWaLF2.jpg" group-title="Filmes | Legendados",Un monde merveilleux [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/381651.mp4
-#EXTINF:-1 tvg-name="O Caso Frieda" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w54E0nMHaZgbzjvaKv0JEA07LNs.jpg" group-title="Filmes | Lancamentos",O Caso Frieda
+#EXTINF:-1 tvg-name="O Caso Frieda" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w54E0nMHaZgbzjvaKv0JEA07LNs.jpg" group-title="Filmes | 2026",O Caso Frieda
 http://opcional.eu/movie/XaD98b/Wdj36F/381650.mp4
 #EXTINF:-1 tvg-name="O Caso Frieda" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w54E0nMHaZgbzjvaKv0JEA07LNs.jpg" group-title="Filmes | Drama",O Caso Frieda
 http://opcional.eu/movie/XaD98b/Wdj36F/381650.mp4
 #EXTINF:-1 tvg-name="O Caso Frieda [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w54E0nMHaZgbzjvaKv0JEA07LNs.jpg" group-title="Filmes | Legendados",O Caso Frieda [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/381649.mp4
-#EXTINF:-1 tvg-name="Espumas ao Vento" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tlSQ0pI3AhgmsI2sLSbrtHKvCet.jpg" group-title="Filmes | Lancamentos",Espumas ao Vento
+#EXTINF:-1 tvg-name="Espumas ao Vento" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tlSQ0pI3AhgmsI2sLSbrtHKvCet.jpg" group-title="Filmes | 2026",Espumas ao Vento
 http://opcional.eu/movie/XaD98b/Wdj36F/381648.mp4
 #EXTINF:-1 tvg-name="Espumas ao Vento" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tlSQ0pI3AhgmsI2sLSbrtHKvCet.jpg" group-title="Filmes | Nacionais",Espumas ao Vento
 http://opcional.eu/movie/XaD98b/Wdj36F/381648.mp4
 #EXTINF:-1 tvg-name="Desert Warrior [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/waxnw1NpzTPY5JkqWvu0muSopRJ.jpg" group-title="Filmes | Legendados",Desert Warrior [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/381647.mp4
-#EXTINF:-1 tvg-name="Até Que Amanheça" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fkGlkmmN5kpqM3RSa5v1hCnL6nG.jpg" group-title="Filmes | Lancamentos",Até Que Amanheça
+#EXTINF:-1 tvg-name="Até Que Amanheça" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fkGlkmmN5kpqM3RSa5v1hCnL6nG.jpg" group-title="Filmes | 2026",Até Que Amanheça
 http://opcional.eu/movie/XaD98b/Wdj36F/381646.mp4
 #EXTINF:-1 tvg-name="Até Que Amanheça" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fkGlkmmN5kpqM3RSa5v1hCnL6nG.jpg" group-title="Filmes | Comedia",Até Que Amanheça
 http://opcional.eu/movie/XaD98b/Wdj36F/381646.mp4
 #EXTINF:-1 tvg-name="Até Que Amanheça [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fkGlkmmN5kpqM3RSa5v1hCnL6nG.jpg" group-title="Filmes | Legendados",Até Que Amanheça [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/381645.mp4
-#EXTINF:-1 tvg-name="A Invocação" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/npRsiLlyhuZsmKNtxHJsLu9tp2z.jpg" group-title="Filmes | Lancamentos",A Invocação
+#EXTINF:-1 tvg-name="A Invocação" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/npRsiLlyhuZsmKNtxHJsLu9tp2z.jpg" group-title="Filmes | 2026",A Invocação
 http://opcional.eu/movie/XaD98b/Wdj36F/381395.mp4
 #EXTINF:-1 tvg-name="A Invocação" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/npRsiLlyhuZsmKNtxHJsLu9tp2z.jpg" group-title="Filmes | Terror",A Invocação
 http://opcional.eu/movie/XaD98b/Wdj36F/381395.mp4
 #EXTINF:-1 tvg-name="A Invocação [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/npRsiLlyhuZsmKNtxHJsLu9tp2z.jpg" group-title="Filmes | Legendados",A Invocação [L]
 http://opcional.eu/movie/XaD98b/Wdj36F/381394.mp4
-#EXTINF:-1 tvg-name="O Estrangeiro" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cXDRV3t0qd5SUdibkfyJ5kQkuSw.jpg" group-title="Filmes | Lancamentos",O Estrangeiro
+#EXTINF:-1 tvg-name="O Estrangeiro" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cXDRV3t0qd5SUdibkfyJ5kQkuSw.jpg" group-title="Filmes | 2026",O Estrangeiro
 http://opcional.eu/movie/XaD98b/Wdj36F/381393.mp4
 #EXTINF:-1 tvg-name="O Estrangeiro" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cXDRV3t0qd5SUdibkfyJ5kQkuSw.jpg" group-title="Filmes | Drama",O Estrangeiro
 http://opcional.eu/movie/XaD98b/Wdj36F/381393.mp4
@@ -29717,12 +29768,6 @@ http://opcional.eu/movie/XaD98b/Wdj36F/251302.mp4
 http://opcional.eu/movie/XaD98b/Wdj36F/251300.mp4
 #EXTINF:-1 tvg-name="Recém-Chegada" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/blMy0CeB43JDA6P5pQl8QGL8kn5.jpg" group-title="Filmes | Comedia",Recém-Chegada
 http://opcional.eu/movie/XaD98b/Wdj36F/251299.mp4
-
-
-
-
-
-
 
 
 
