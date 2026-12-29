@@ -30,20 +30,14 @@ http://nousplayer.io:8880/osvaldoserga/os4112021/1155836
 
 
 
-
-
-
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://images.mediotiempo.com/LHJ53bTlIOP881-ROMSPccGCZVA=/345x194/uploads/media/2026/08/05/inicia-granja-vip-conoce-fecha.jpg" group-title="GRANJA VIP (MEXICO) 1",CAM 1
-http://nousplayer.io:8880/live/007510a1/miguelnieto/1303214.ts
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://images.mediotiempo.com/LHJ53bTlIOP881-ROMSPccGCZVA=/345x194/uploads/media/2026/08/05/inicia-granja-vip-conoce-fecha.jpg" group-title="GRANJA VIP (MEXICO) 1",CAM 2
-http://nousplayer.io:8880/live/007510a1/miguelnieto/1303202.ts
-
+http://nousplayer.io:8880/live/007510a1/miguelnieto/1285296.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://images.mediotiempo.com/LHJ53bTlIOP881-ROMSPccGCZVA=/345x194/uploads/media/2026/08/05/inicia-granja-vip-conoce-fecha.jpg" group-title="GRANJA VIP (MEXICO) 2",CAM 1
-http://nousplayer.io:8880/live/robertogarci4/017261/1303214.ts
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://images.mediotiempo.com/LHJ53bTlIOP881-ROMSPccGCZVA=/345x194/uploads/media/2026/08/05/inicia-granja-vip-conoce-fecha.jpg" group-title="GRANJA VIP (MEXICO) 2",CAM 2
-http://nousplayer.io:8880/live/robertogarci4/017261/1303202.ts
+http://nousplayer.io:8880/live/robertogarci4/017261/1285296.ts
 
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://images.mediotiempo.com/LHJ53bTlIOP881-ROMSPccGCZVA=/345x194/uploads/media/2026/08/05/inicia-granja-vip-conoce-fecha.jpg" group-title="GRANJA VIP (MEXICO) 3",CAM 1
+http://nousplayer.io:8880/leticiavargas/1469LV3854@/1285296
 
 
 
